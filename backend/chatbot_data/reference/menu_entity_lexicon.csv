@@ -1,0 +1,162 @@
+﻿phrase,entity_type,canonical_id,canonical_value,source_file,language,normalization_note
+beef burger,FOOD,P001,Classic Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+classic burger,FOOD,P001,Classic Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+classic beef,FOOD,P001,Classic Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+regular beef burger,FOOD,P001,Classic Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+single beef burger,FOOD,P001,Classic Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+burger with beef,FOOD,P001,Classic Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+beef sandwich,FOOD,P001,Classic Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+classic beef burger,FOOD,P001,Classic Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cheeseburger,FOOD,P002,Cheese Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cheese burger,FOOD,P002,Cheese Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+beef cheeseburger,FOOD,P002,Cheese Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+burger with cheese,FOOD,P002,Cheese Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+classic cheese burger,FOOD,P002,Cheese Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cheese beef burger,FOOD,P002,Cheese Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+double burger,FOOD,P003,Double Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+double cheeseburger,FOOD,P003,Double Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+double beef,FOOD,P003,Double Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+two patty burger,FOOD,P003,Double Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+burger with two patties,FOOD,P003,Double Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+double beef burger,FOOD,P003,Double Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+bbq burger,FOOD,P004,BBQ Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+barbecue beef burger,FOOD,P004,BBQ Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+beef burger with bbq sauce,FOOD,P004,BBQ Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+barbecue burger,FOOD,P004,BBQ Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+bbq beef burger,FOOD,P004,BBQ Beef Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+mushroom burger,FOOD,P005,Mushroom Swiss Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+swiss mushroom burger,FOOD,P005,Mushroom Swiss Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+beef mushroom burger,FOOD,P005,Mushroom Swiss Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+burger with mushrooms,FOOD,P005,Mushroom Swiss Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+mushroom swiss burger,FOOD,P005,Mushroom Swiss Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken burger,FOOD,P006,Crispy Chicken Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+crispy burger,FOOD,P006,Crispy Chicken Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+crispy chicken sandwich,FOOD,P006,Crispy Chicken Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+fried chicken burger,FOOD,P006,Crispy Chicken Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+breaded chicken burger,FOOD,P006,Crispy Chicken Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+crispy chicken burger,FOOD,P006,Crispy Chicken Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+grilled burger,FOOD,P007,Grilled Chicken Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+grilled chicken burger,FOOD,P007,Grilled Chicken Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken breast burger,FOOD,P007,Grilled Chicken Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+grilled chicken sandwich burger,FOOD,P007,Grilled Chicken Burger,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+margherita,FOOD,P008,Margherita Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cheese pizza,FOOD,P008,Margherita Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+classic cheese pizza,FOOD,P008,Margherita Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+tomato mozzarella pizza,FOOD,P008,Margherita Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+margherita pizza,FOOD,P008,Margherita Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken pizza,FOOD,P009,Chicken Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+pizza with chicken,FOOD,P009,Chicken Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken and cheese pizza,FOOD,P009,Chicken Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+pepperoni,FOOD,P010,Pepperoni Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+pepperoni pie,FOOD,P010,Pepperoni Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+pepperoni and cheese pizza,FOOD,P010,Pepperoni Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+pepperoni pizza,FOOD,P010,Pepperoni Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+mushroom pizza,FOOD,P011,Mushroom Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+mushroom and cheese pizza,FOOD,P011,Mushroom Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+bbq chicken pizza,FOOD,P012,BBQ Chicken Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+barbecue chicken pizza,FOOD,P012,BBQ Chicken Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken bbq pizza,FOOD,P012,BBQ Chicken Pizza,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken shawarma,FOOD,P013,Chicken Shawarma Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+shawarma chicken,FOOD,P013,Chicken Shawarma Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken wrap,FOOD,P013,Chicken Shawarma Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken shawarma sandwich,FOOD,P013,Chicken Shawarma Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken shawarma wrap,FOOD,P013,Chicken Shawarma Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+beef shawarma,FOOD,P014,Beef Shawarma Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+shawarma beef,FOOD,P014,Beef Shawarma Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+beef wrap,FOOD,P014,Beef Shawarma Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+beef shawarma sandwich,FOOD,P014,Beef Shawarma Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+beef shawarma wrap,FOOD,P014,Beef Shawarma Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+crispy wrap,FOOD,P015,Crispy Chicken Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+crispy chicken,FOOD,P015,Crispy Chicken Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+fried chicken wrap,FOOD,P015,Crispy Chicken Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken tortilla wrap,FOOD,P015,Crispy Chicken Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+crispy chicken wrap,FOOD,P015,Crispy Chicken Wrap,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken sandwich,FOOD,P016,Grilled Chicken Sandwich,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+grilled chicken sandwich,FOOD,P016,Grilled Chicken Sandwich,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+grilled sandwich,FOOD,P016,Grilled Chicken Sandwich,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+philly cheesesteak,FOOD,P017,Philly Beef Sandwich,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+philly steak sandwich,FOOD,P017,Philly Beef Sandwich,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+beef sandwich with peppers,FOOD,P017,Philly Beef Sandwich,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+steak sandwich,FOOD,P017,Philly Beef Sandwich,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+philly beef sandwich,FOOD,P017,Philly Beef Sandwich,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+fries,FOOD,P018,Regular Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+french fries,FOOD,P018,Regular Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+small fries,FOOD,P018,Regular Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+regular french fries,FOOD,P018,Regular Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+potato fries,FOOD,P018,Regular Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+regular fries,FOOD,P018,Regular Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+large fries,FOOD,P019,Large Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+big fries,FOOD,P019,Large Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+large french fries,FOOD,P019,Large Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+big portion of fries,FOOD,P019,Large Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cheese fries,FOOD,P020,Cheese Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+fries with cheese,FOOD,P020,Cheese Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+loaded cheese fries,FOOD,P020,Cheese Fries,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+onion rings,FOOD,P021,Onion Rings,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+fried onion rings,FOOD,P021,Onion Rings,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+crispy onions,FOOD,P021,Onion Rings,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+mozzarella sticks,FOOD,P022,Mozzarella Sticks,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cheese sticks,FOOD,P022,Mozzarella Sticks,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+fried mozzarella,FOOD,P022,Mozzarella Sticks,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+nuggets,FOOD,P023,Chicken Nuggets,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken nuggets,FOOD,P023,Chicken Nuggets,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken bites,FOOD,P023,Chicken Nuggets,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chicken pieces,FOOD,P023,Chicken Nuggets,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+brownie,FOOD,P024,Chocolate Brownie,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chocolate brownie,FOOD,P024,Chocolate Brownie,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chocolate cake bar,FOOD,P024,Chocolate Brownie,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cheesecake,FOOD,P025,Cheesecake,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cheese cake,FOOD,P025,Cheesecake,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cheesecake slice,FOOD,P025,Cheesecake,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cookie,FOOD,P026,Chocolate Cookie,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chocolate cookie,FOOD,P026,Chocolate Cookie,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+chocolate chip cookie,FOOD,P026,Chocolate Cookie,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+coke,FOOD,P027,Cola,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+coca cola,FOOD,P027,Cola,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+soft drink,FOOD,P027,Cola,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cola drink,FOOD,P027,Cola,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+cola,FOOD,P027,Cola,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+orange juice,FOOD,P028,Orange Juice,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+fresh orange,FOOD,P028,Orange Juice,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+oj,FOOD,P028,Orange Juice,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+water,FOOD,P029,Bottled Water,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+mineral water,FOOD,P029,Bottled Water,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+bottled water,FOOD,P029,Bottled Water,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+lemon mint,FOOD,P030,Lemon Mint,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+lemon with mint,FOOD,P030,Lemon Mint,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+mint lemonade,FOOD,P030,Lemon Mint,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+lemonade mint,FOOD,P030,Lemon Mint,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+iced tea,FOOD,P031,Iced Tea,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+ice tea,FOOD,P031,Iced Tea,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+lemon iced tea,FOOD,P031,Iced Tea,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+milkshake,FOOD,P032,Milkshake,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+vanilla shake,FOOD,P032,Milkshake,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+milk shake,FOOD,P032,Milkshake,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+vanilla milkshake,FOOD,P032,Milkshake,product_aliases.csv,en,Case-insensitive matching; preserve original utterance for offsets.
+no onions,MODIFIER,M001,No onions,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+no tomatoes,MODIFIER,M002,No tomatoes,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+no lettuce,MODIFIER,M003,No lettuce,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+no pickles,MODIFIER,M004,No pickles,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+no sauce,MODIFIER,M005,No sauce,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+extra cheese,MODIFIER,M006,Extra cheese,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+extra patty,MODIFIER,M007,Extra patty,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+extra sauce,MODIFIER,M008,Extra sauce,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+extra jalapenos,MODIFIER,M009,Extra jalapenos,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+well done,MODIFIER,M010,Well done,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+light sauce,MODIFIER,M011,Light sauce,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+sauce on the side,MODIFIER,M012,Sauce on the side,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+without onions,MODIFIER,M001,No onions,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+remove onions,MODIFIER,M001,No onions,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+hold the onions,MODIFIER,M001,No onions,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+without tomatoes,MODIFIER,M002,No tomatoes,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+remove tomatoes,MODIFIER,M002,No tomatoes,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+without lettuce,MODIFIER,M003,No lettuce,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+without pickles,MODIFIER,M004,No pickles,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+without sauce,MODIFIER,M005,No sauce,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+add cheese,MODIFIER,M006,Extra cheese,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+more cheese,MODIFIER,M006,Extra cheese,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+add another patty,MODIFIER,M007,Extra patty,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+add more sauce,MODIFIER,M008,Extra sauce,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+add jalapenos,MODIFIER,M009,Extra jalapenos,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+cook it well done,MODIFIER,M010,Well done,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.
+less sauce,MODIFIER,M011,Light sauce,menu_modifiers.csv,en,Map explicit modifier phrases; do not infer absent modifiers.

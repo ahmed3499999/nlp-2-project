@@ -1,0 +1,160 @@
+﻿product_id,modifier_id,allowed,extra_charge,data_origin,spec_status
+P001,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P001,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P001,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P001,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P001,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P001,M006,True,To be confirmed,custom,proposed_operational_rule
+P001,M007,True,To be confirmed,custom,proposed_operational_rule
+P001,M008,True,To be confirmed,custom,proposed_operational_rule
+P001,M009,True,To be confirmed,custom,proposed_operational_rule
+P001,M010,True,No additional charge assumed,custom,proposed_operational_rule
+P001,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P001,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P002,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P002,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P002,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P002,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P002,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P002,M006,True,To be confirmed,custom,proposed_operational_rule
+P002,M007,True,To be confirmed,custom,proposed_operational_rule
+P002,M008,True,To be confirmed,custom,proposed_operational_rule
+P002,M009,True,To be confirmed,custom,proposed_operational_rule
+P002,M010,True,No additional charge assumed,custom,proposed_operational_rule
+P002,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P002,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P003,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P003,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P003,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P003,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P003,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P003,M006,True,To be confirmed,custom,proposed_operational_rule
+P003,M007,True,To be confirmed,custom,proposed_operational_rule
+P003,M008,True,To be confirmed,custom,proposed_operational_rule
+P003,M009,True,To be confirmed,custom,proposed_operational_rule
+P003,M010,True,No additional charge assumed,custom,proposed_operational_rule
+P003,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P003,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P004,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P004,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P004,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P004,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P004,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P004,M006,True,To be confirmed,custom,proposed_operational_rule
+P004,M007,True,To be confirmed,custom,proposed_operational_rule
+P004,M008,True,To be confirmed,custom,proposed_operational_rule
+P004,M009,True,To be confirmed,custom,proposed_operational_rule
+P004,M010,True,No additional charge assumed,custom,proposed_operational_rule
+P004,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P004,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P005,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P005,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P005,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P005,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P005,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P005,M006,True,To be confirmed,custom,proposed_operational_rule
+P005,M007,True,To be confirmed,custom,proposed_operational_rule
+P005,M008,True,To be confirmed,custom,proposed_operational_rule
+P005,M009,True,To be confirmed,custom,proposed_operational_rule
+P005,M010,True,No additional charge assumed,custom,proposed_operational_rule
+P005,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P005,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P006,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P006,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P006,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P006,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P006,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P006,M006,True,To be confirmed,custom,proposed_operational_rule
+P006,M007,True,To be confirmed,custom,proposed_operational_rule
+P006,M008,True,To be confirmed,custom,proposed_operational_rule
+P006,M009,True,To be confirmed,custom,proposed_operational_rule
+P006,M010,True,No additional charge assumed,custom,proposed_operational_rule
+P006,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P006,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P007,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P007,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P007,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P007,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P007,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P007,M006,True,To be confirmed,custom,proposed_operational_rule
+P007,M007,True,To be confirmed,custom,proposed_operational_rule
+P007,M008,True,To be confirmed,custom,proposed_operational_rule
+P007,M009,True,To be confirmed,custom,proposed_operational_rule
+P007,M010,True,No additional charge assumed,custom,proposed_operational_rule
+P007,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P007,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P008,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P008,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P008,M006,True,To be confirmed,custom,proposed_operational_rule
+P008,M008,True,To be confirmed,custom,proposed_operational_rule
+P008,M009,True,To be confirmed,custom,proposed_operational_rule
+P009,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P009,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P009,M006,True,To be confirmed,custom,proposed_operational_rule
+P009,M008,True,To be confirmed,custom,proposed_operational_rule
+P009,M009,True,To be confirmed,custom,proposed_operational_rule
+P010,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P010,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P010,M006,True,To be confirmed,custom,proposed_operational_rule
+P010,M008,True,To be confirmed,custom,proposed_operational_rule
+P010,M009,True,To be confirmed,custom,proposed_operational_rule
+P011,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P011,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P011,M006,True,To be confirmed,custom,proposed_operational_rule
+P011,M008,True,To be confirmed,custom,proposed_operational_rule
+P011,M009,True,To be confirmed,custom,proposed_operational_rule
+P012,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P012,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P012,M006,True,To be confirmed,custom,proposed_operational_rule
+P012,M008,True,To be confirmed,custom,proposed_operational_rule
+P012,M009,True,To be confirmed,custom,proposed_operational_rule
+P013,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P013,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P013,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P013,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P013,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P013,M006,True,To be confirmed,custom,proposed_operational_rule
+P013,M008,True,To be confirmed,custom,proposed_operational_rule
+P013,M009,True,To be confirmed,custom,proposed_operational_rule
+P013,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P013,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P014,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P014,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P014,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P014,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P014,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P014,M006,True,To be confirmed,custom,proposed_operational_rule
+P014,M008,True,To be confirmed,custom,proposed_operational_rule
+P014,M009,True,To be confirmed,custom,proposed_operational_rule
+P014,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P014,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P015,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P015,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P015,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P015,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P015,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P015,M006,True,To be confirmed,custom,proposed_operational_rule
+P015,M008,True,To be confirmed,custom,proposed_operational_rule
+P015,M009,True,To be confirmed,custom,proposed_operational_rule
+P015,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P015,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P016,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P016,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P016,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P016,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P016,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P016,M006,True,To be confirmed,custom,proposed_operational_rule
+P016,M008,True,To be confirmed,custom,proposed_operational_rule
+P016,M009,True,To be confirmed,custom,proposed_operational_rule
+P016,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P016,M012,True,No additional charge assumed,custom,proposed_operational_rule
+P017,M001,True,No additional charge assumed,custom,proposed_operational_rule
+P017,M002,True,No additional charge assumed,custom,proposed_operational_rule
+P017,M003,True,No additional charge assumed,custom,proposed_operational_rule
+P017,M004,True,No additional charge assumed,custom,proposed_operational_rule
+P017,M005,True,No additional charge assumed,custom,proposed_operational_rule
+P017,M006,True,To be confirmed,custom,proposed_operational_rule
+P017,M008,True,To be confirmed,custom,proposed_operational_rule
+P017,M009,True,To be confirmed,custom,proposed_operational_rule
+P017,M011,True,No additional charge assumed,custom,proposed_operational_rule
+P017,M012,True,No additional charge assumed,custom,proposed_operational_rule

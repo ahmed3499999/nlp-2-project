@@ -1,0 +1,135 @@
+﻿alias,canonical_product_id,canonical_product_name,alias_type,language,match_priority,requires_context_check,data_origin,spec_status
+beef burger,P001,Classic Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+classic burger,P001,Classic Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+classic beef,P001,Classic Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+regular beef burger,P001,Classic Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+single beef burger,P001,Classic Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+burger with beef,P001,Classic Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+beef sandwich,P001,Classic Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+classic beef burger,P001,Classic Beef Burger,canonical_name,en,1,False,custom,approved_project_spec
+cheeseburger,P002,Cheese Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cheese burger,P002,Cheese Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+beef cheeseburger,P002,Cheese Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+burger with cheese,P002,Cheese Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+classic cheese burger,P002,Cheese Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cheese beef burger,P002,Cheese Beef Burger,canonical_name,en,1,False,custom,approved_project_spec
+double burger,P003,Double Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+double cheeseburger,P003,Double Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+double beef,P003,Double Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+two patty burger,P003,Double Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+burger with two patties,P003,Double Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+double beef burger,P003,Double Beef Burger,canonical_name,en,1,False,custom,approved_project_spec
+bbq burger,P004,BBQ Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+barbecue beef burger,P004,BBQ Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+beef burger with bbq sauce,P004,BBQ Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+barbecue burger,P004,BBQ Beef Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+bbq beef burger,P004,BBQ Beef Burger,canonical_name,en,1,False,custom,approved_project_spec
+mushroom burger,P005,Mushroom Swiss Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+swiss mushroom burger,P005,Mushroom Swiss Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+beef mushroom burger,P005,Mushroom Swiss Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+burger with mushrooms,P005,Mushroom Swiss Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+mushroom swiss burger,P005,Mushroom Swiss Burger,canonical_name,en,1,False,custom,approved_project_spec
+chicken burger,P006,Crispy Chicken Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+crispy burger,P006,Crispy Chicken Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+crispy chicken sandwich,P006,Crispy Chicken Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+fried chicken burger,P006,Crispy Chicken Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+breaded chicken burger,P006,Crispy Chicken Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+crispy chicken burger,P006,Crispy Chicken Burger,canonical_name,en,1,False,custom,approved_project_spec
+grilled burger,P007,Grilled Chicken Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+grilled chicken burger,P007,Grilled Chicken Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken breast burger,P007,Grilled Chicken Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+grilled chicken sandwich burger,P007,Grilled Chicken Burger,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+margherita,P008,Margherita Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cheese pizza,P008,Margherita Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+classic cheese pizza,P008,Margherita Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+tomato mozzarella pizza,P008,Margherita Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+margherita pizza,P008,Margherita Pizza,canonical_name,en,1,False,custom,approved_project_spec
+chicken pizza,P009,Chicken Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+pizza with chicken,P009,Chicken Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken and cheese pizza,P009,Chicken Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+pepperoni,P010,Pepperoni Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+pepperoni pie,P010,Pepperoni Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+pepperoni and cheese pizza,P010,Pepperoni Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+pepperoni pizza,P010,Pepperoni Pizza,canonical_name,en,1,False,custom,approved_project_spec
+mushroom pizza,P011,Mushroom Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+mushroom and cheese pizza,P011,Mushroom Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+bbq chicken pizza,P012,BBQ Chicken Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+barbecue chicken pizza,P012,BBQ Chicken Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken bbq pizza,P012,BBQ Chicken Pizza,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken shawarma,P013,Chicken Shawarma Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+shawarma chicken,P013,Chicken Shawarma Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken wrap,P013,Chicken Shawarma Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken shawarma sandwich,P013,Chicken Shawarma Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken shawarma wrap,P013,Chicken Shawarma Wrap,canonical_name,en,1,False,custom,approved_project_spec
+beef shawarma,P014,Beef Shawarma Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+shawarma beef,P014,Beef Shawarma Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+beef wrap,P014,Beef Shawarma Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+beef shawarma sandwich,P014,Beef Shawarma Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+beef shawarma wrap,P014,Beef Shawarma Wrap,canonical_name,en,1,False,custom,approved_project_spec
+crispy wrap,P015,Crispy Chicken Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+crispy chicken,P015,Crispy Chicken Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+fried chicken wrap,P015,Crispy Chicken Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken tortilla wrap,P015,Crispy Chicken Wrap,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+crispy chicken wrap,P015,Crispy Chicken Wrap,canonical_name,en,1,False,custom,approved_project_spec
+chicken sandwich,P016,Grilled Chicken Sandwich,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+grilled chicken sandwich,P016,Grilled Chicken Sandwich,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+grilled sandwich,P016,Grilled Chicken Sandwich,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+philly cheesesteak,P017,Philly Beef Sandwich,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+philly steak sandwich,P017,Philly Beef Sandwich,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+beef sandwich with peppers,P017,Philly Beef Sandwich,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+steak sandwich,P017,Philly Beef Sandwich,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+philly beef sandwich,P017,Philly Beef Sandwich,canonical_name,en,1,False,custom,approved_project_spec
+fries,P018,Regular Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+french fries,P018,Regular Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+small fries,P018,Regular Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+regular french fries,P018,Regular Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+potato fries,P018,Regular Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+regular fries,P018,Regular Fries,canonical_name,en,1,False,custom,approved_project_spec
+large fries,P019,Large Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+big fries,P019,Large Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+large french fries,P019,Large Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+big portion of fries,P019,Large Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cheese fries,P020,Cheese Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+fries with cheese,P020,Cheese Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+loaded cheese fries,P020,Cheese Fries,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+onion rings,P021,Onion Rings,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+fried onion rings,P021,Onion Rings,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+crispy onions,P021,Onion Rings,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+mozzarella sticks,P022,Mozzarella Sticks,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cheese sticks,P022,Mozzarella Sticks,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+fried mozzarella,P022,Mozzarella Sticks,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+nuggets,P023,Chicken Nuggets,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken nuggets,P023,Chicken Nuggets,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken bites,P023,Chicken Nuggets,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chicken pieces,P023,Chicken Nuggets,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+brownie,P024,Chocolate Brownie,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chocolate brownie,P024,Chocolate Brownie,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chocolate cake bar,P024,Chocolate Brownie,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cheesecake,P025,Cheesecake,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cheese cake,P025,Cheesecake,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cheesecake slice,P025,Cheesecake,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cookie,P026,Chocolate Cookie,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chocolate cookie,P026,Chocolate Cookie,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+chocolate chip cookie,P026,Chocolate Cookie,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+coke,P027,Cola,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+coca cola,P027,Cola,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+soft drink,P027,Cola,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cola drink,P027,Cola,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+cola,P027,Cola,canonical_name,en,1,False,custom,approved_project_spec
+orange juice,P028,Orange Juice,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+fresh orange,P028,Orange Juice,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+oj,P028,Orange Juice,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+water,P029,Bottled Water,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+mineral water,P029,Bottled Water,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+bottled water,P029,Bottled Water,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+lemon mint,P030,Lemon Mint,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+lemon with mint,P030,Lemon Mint,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+mint lemonade,P030,Lemon Mint,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+lemonade mint,P030,Lemon Mint,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+iced tea,P031,Iced Tea,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+ice tea,P031,Iced Tea,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+lemon iced tea,P031,Iced Tea,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+milkshake,P032,Milkshake,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+vanilla shake,P032,Milkshake,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+milk shake,P032,Milkshake,synonym_or_common_variant,en,2,True,custom,approved_project_spec
+vanilla milkshake,P032,Milkshake,synonym_or_common_variant,en,2,True,custom,approved_project_spec

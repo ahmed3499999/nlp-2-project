@@ -1,0 +1,16 @@
+﻿alias,mapped_to,also_matches
+beef burger,P001,P002;P003;P004;P005
+classic burger,P001,P002
+burger with beef,P001,P004
+beef sandwich,P001,P014;P017
+cheeseburger,P002,P003
+chicken burger,P006,P007
+cheese pizza,P008,P009;P010;P011
+chicken pizza,P009,P012
+chicken wrap,P013,P015
+crispy chicken,P015,P006
+chicken sandwich,P016,P006;P007;P013
+grilled chicken sandwich,P016,P007
+grilled sandwich,P016,P007
+fries,P018,P019;P020
+french fries,P018,P019

@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local SQLite database (created on startup)
+*.db
+*.db-journal
+*.sqlite3
+
+# Environments / editors
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,704 @@
+faq_id,text,source
+F01,when do you open,hand
+F01,opening time,hand
+F01,what time are you open from,hand
+F01,when does the restaurant open,hand
+F01,opening hours,hand
+F01,what are your working hours,hand
+F01,are you open in the morning,hand
+F01,how early can i order,hand
+F01,u open at what time,hand
+F01,when do u start,hand
+F02,when do you close,hand
+F02,closing time,hand
+F02,how late are you open,hand
+F02,until what time are you open,hand
+F02,are you open late,hand
+F02,what time do you shut,hand
+F02,when is last closing,hand
+F02,r u open till midnight,hand
+F02,when do u close,hand
+F02,how late can i order,hand
+F03,do you deliver,hand
+F03,is delivery available,hand
+F03,can you deliver to my house,hand
+F03,home delivery,hand
+F03,do you bring food to homes,hand
+F03,how far do you deliver,hand
+F03,what is your delivery area,hand
+F03,delivery radius,hand
+F03,do u do delivery,hand
+F03,can i get my food delivered,hand
+F04,delivery fee,hand
+F04,delivery cost,hand
+F04,delivery price,hand
+F04,what do you charge for delivery,hand
+F04,is delivery free,hand
+F04,how much do you charge to bring it,hand
+F04,how much extra for delivery,hand
+F04,delivery charges,hand
+F04,how much is the delivry,hand
+F04,price of shipping,hand
+F05,minimum order value,hand
+F05,is there a minimum order,hand
+F05,smallest order allowed,hand
+F05,how much do i have to order,hand
+F05,minimum amount to order,hand
+F05,can i order for 50 egp,hand
+F05,min order,hand
+F05,what is the lowest i can order,hand
+F05,do i need to spend a certain amount,hand
+F06,delivery time,hand
+F06,how long will it take to arrive,hand
+F06,how fast is delivery,hand
+F06,when will my food arrive if i order now,hand
+F06,estimated delivery time,hand
+F06,how many minutes for delivery,hand
+F06,how long do i wait,hand
+F06,how long for the food to come,hand
+F06,delivry time,hand
+F07,is pickup available,hand
+F07,can i collect my order,hand
+F07,takeaway,hand
+F07,do you have take away,hand
+F07,can i come and get the food myself,hand
+F07,pick up option,hand
+F07,can i order online and pick it up,hand
+F07,self pickup,hand
+F07,can i pickup,hand
+F08,can i pay by card,hand
+F08,do you take visa,hand
+F08,is mastercard accepted,hand
+F08,card payment,hand
+F08,can i pay with my debit card,hand
+F08,credit card,hand
+F08,can i use my visa,hand
+F08,do u accept cards,hand
+F08,pay by card,hand
+F09,can i pay cash,hand
+F09,cash on delivery,hand
+F09,is cash ok,hand
+F09,can i pay with money when it arrives,hand
+F09,do you take cash,hand
+F09,cash payment,hand
+F09,pay in cash,hand
+F09,can i pay the driver,hand
+F09,do u accept cash,hand
+F10,how can i cancel an order,hand
+F10,is it possible to cancel,hand
+F10,can i cancel after ordering,hand
+F10,cancellation policy,hand
+F10,until when can i cancel,hand
+F10,i changed my mind can i cancel,hand
+F10,can i call off my order,hand
+F10,cancel order policy,hand
+F11,can i change my order,hand
+F11,can i edit my order,hand
+F11,can i add something to my order,hand
+F11,can i remove an item after ordering,hand
+F11,is it possible to update my order,hand
+F11,until when can i change my order,hand
+F11,modify order policy,hand
+F11,can i swap an item,hand
+F12,do you have vegetarian food,hand
+F12,any meat free options,hand
+F12,what can vegetarians eat,hand
+F12,veggie options,hand
+F12,do you serve vegetarian meals,hand
+F12,is there food without meat,hand
+F12,i am vegetarian what do you have,hand
+F12,any veg pizza,hand
+F13,can i book a table,hand
+F13,do you accept bookings,hand
+F13,can i reserve a table,hand
+F13,table reservation,hand
+F13,is booking possible,hand
+F13,do i need a reservation,hand
+F13,can i reserve seats,hand
+F13,do u take reservations,hand
+F14,can i get a refund,hand
+F14,refund policy,hand
+F14,can i get my money back,hand
+F14,how do refunds work,hand
+F14,do you return money,hand
+F14,i want a refund what do i do,hand
+F14,money back,hand
+F14,who handles refunds,hand
+F06,i have to check the delivery tie how to do it,bitext
+F06,need to check the delivery time where can i do it,bitext
+F06,I'd like to see the delivery time of my order,bitext
+F06,"I want to see the delivery time, I need help",bitext
+F06,i have to see the delivery time of my order were do i do it,bitext
+F06,wanna see the delivery tim of my online order could i get some help,bitext
+F06,id like to see the delivery time of my onlie order could ya help me,bitext
+F06,"I got to see the delivery time, how can I do it?",bitext
+F06,"I would like to check the delivery time of my online order, how to do it?",bitext
+F06,"I got to see the delivery time of my online order, I need assistaance",bitext
+F06,"I'd like to se the delivery time of my order, can you help me?",bitext
+F06,"I got to see the delivery time, where do I do it?",bitext
+F06,"I would like to see the delivery time , I need help",bitext
+F06,i have to check the delivert time i need help,bitext
+F06,I'd like to see the delivery time of my order could ya help me,bitext
+F06,"I got to see the drlivery time of my order, help me",bitext
+F06,"I have to see the delivery time, could I get some help?",bitext
+F06,I'd like to see the delivery time how to do it,bitext
+F06,i got to check the delivery time of my order could i get some help,bitext
+F06,I'd like to see the delivery time of my online order can i get some help,bitext
+F06,"I want to check the delivery time, how can I do it?",bitext
+F06,where can I check the delivery time of my order?,bitext
+F06,"I got to see the delivery time, could you help me?",bitext
+F06,"I would like to check the delivery time of my order, I need help",bitext
+F06,"I would like to check the delivery time, how could I do it?",bitext
+F08,i have to pay with a card where can i do it,bitext
+F08,"I want to pay with a debit card, where do I do it?",bitext
+F08,"I got to pay with a credit card, where could I do it?",bitext
+F08,"I would like to paywith a credit card, could you help me?",bitext
+F08,"I want to pay by credit card, will you help me ?",bitext
+F08,"I want to pa by credit card, could you help me?",bitext
+F08,"I'd like to pay by credit card, I need help",bitext
+F08,need to pay by card,bitext
+F08,"I got to pay by card, whree can I do it?",bitext
+F08,wanna pay by credit card how to do it,bitext
+F08,"I got to pay with a credit card, how to do it?",bitext
+F08,I want to pay with a credit card,bitext
+F08,"I got to pay with a card, I need assistance",bitext
+F08,"I have to pay by debit card, wgere can I do it?",bitext
+F08,"I'd like to pay by credit card, where to do it?",bitext
+F08,"I need to pay by debit card, will you help me?",bitext
+F08,"I would like topay with a credit card, how can I do it?",bitext
+F08,"I'd like to pay with a card, where do I do it?",bitext
+F08,would it be possible to pay with a credit card,bitext
+F08,wana pay with a debit card how do i do it,bitext
+F08,id like to pay by credit card could i get some help,bitext
+F08,could I pay with a credit card?,bitext
+F08,help me to pay with a debit card,bitext
+F08,need to pay with a debit card where od i do it,bitext
+F08,I want help paying with a debit card,bitext
+F10,cancel my order,bitext
+F10,"I would like to cancel my online order, can you help me ?",bitext
+F10,i have to cancel my order will uhelp me,bitext
+F10,i got to cancel my order where could i do it,bitext
+F10,i have to cancel my online order where do i do it,bitext
+F10,"I want to cancel my online order, where do I do it?",bitext
+F10,"I'd lik to cancel my order, how to do it?",bitext
+F10,"I got to cancel my order, can I get some help?",bitext
+F10,"I want to cancel my online order, can I get some help?",bitext
+F10,i have to cancel my online order were can i do it,bitext
+F10,"I need to cancel my online order, can I get some help ?",bitext
+F10,i want sasistance canceling my order,bitext
+F10,I'd like toi cancel my order could uhelp me,bitext
+F10,help me cancelling my order,bitext
+F10,need to cancel my order how could i do it,bitext
+F10,id like to cancel my online order can i get some help,bitext
+F10,"I'd liker to cancel my online order, where can I do it?",bitext
+F10,id like to cancel my order can i get some help,bitext
+F10,"I need to cancel my order, where to do it?",bitext
+F10,"I would like to cancel ym online order, where can I do it?",bitext
+F10,could uhelp me canceling my online order,bitext
+F10,"I would like to cancel my order, where can I od it?",bitext
+F10,I'd like to cancel my online order i need assistance,bitext
+F10,"I need to cancel my order, where do I do it?",bitext
+F10,I want to cancel my online ordee,bitext
+F11,Iwant help to remove some entrees from my order,bitext
+F11,i haveto remove some entrees from my order could uhelp me,bitext
+F11,"I would like to add some desserts to my order, can you help me?",bitext
+F11,i have to remove some drinks from my online order will uhelp me,bitext
+F11,i want assistance removing some items from my order,bitext
+F11,"I have to delete some items from my online order, hwlp me",bitext
+F11,"I need to delete some items from my online order, where could I do it?",bitext
+F11,id like to delete some items frmo my order could i get some help,bitext
+F11,"I got to remove some items from my order, cxan you help me?",bitext
+F11,"I would like to change my online order, where can I do it ?",bitext
+F11,I want to remove some entreees from my online order,bitext
+F11,I got to remove some desserts from my order,bitext
+F11,need to add some entrees to my online order where can i do it,bitext
+F11,i got to change my order how do i do it,bitext
+F11,"I have to change my onlineorder, how could I do it?",bitext
+F11,"I want to add some drinks to my order, I need assitance",bitext
+F11,how could i modify my order,bitext
+F11,wanna modify my online order where do i do it,bitext
+F11,"I want to add some desserts to my order, I need assistance",bitext
+F11,I need to remove soem drinks from my order,bitext
+F11,id like to delete some desserts from my order will ya help me,bitext
+F11,can uhelp me to add some items to my ordr,bitext
+F11,"I would like to add some desserts to my order, help me",bitext
+F11,"I have to remove some entrees frm my online order, how could I do it?",bitext
+F11,I'd like to remove some entrees from my oredr,bitext
+F13,how do i make a reservatin at a bar,bitext
+F13,need to make a reservation where do i do it,bitext
+F13,"I would like to book a table at a bar, help me",bitext
+F13,"I would like to reserve a table at a restaurant, help me",bitext
+F13,I'd like to make a reservation for an event at a restaurant how do i do it,bitext
+F13,"I would like to book a table at a restaurant, could you help me?",bitext
+F13,i got to make a reservation at a bar i need assistance,bitext
+F13,wanna reserve a table at a coffee shop can i gety some help,bitext
+F13,"I need to book a table at a restaurant, how could I do it?",bitext
+F13,"I got to make a reservation for an event at a bar, where to do it?",bitext
+F13,"I have to book a table , where do I do it?",bitext
+F13,where can I book a table at a coffee shop?,bitext
+F13,i got to make a reservation at a ocffee shop i need assistance,bitext
+F13,"I want to reserve a table at a restaurant , could you help me?",bitext
+F13,would it be possible to make a reservation at a coffee shop,bitext
+F13,can uhelp me to book a table ast a bar,bitext
+F13,wanna book a tzble i need assistance,bitext
+F13,i want help reserving a table at a restaurant,bitext
+F13,"I got to book a table at a coffee shop, how to do i?",bitext
+F13,"I have to reserve a table, oculd you help me?",bitext
+F13,help me make a reservation for an event at a coffee shop,bitext
+F13,"I'd like to reserve a table at a coffee shop, how to do it?",bitext
+F13,need to book a table will uhelp me,bitext
+F13,"I want to make a reservation at a coffee shop, help me",bitext
+F13,"I have to book a table at a restaurant, where do I do it?",bitext
+NONE,I'm having a business meeting could uhelp me order catering,bitext
+NONE,"I want a coffee shop for sale, could I find it ?",bitext
+F27,can you help me to speak with a human?,bitext
+NONE,"I'd like to search for a franchise for sale, where can I do it?",bitext
+NONE,need to cacnel my catering order can uhelp me,bitext
+F27,"I do not understand you, I got to talk to an human agent",bitext
+NONE,"I am having a celebratiion, help me order catering",bitext
+NONE,i have to cancel my catering order where can i do it,bitext
+NONE,i got to search for a franchise for sale help me,bitext
+F27,"I do not understand you, could you help me speak with an operator?",bitext
+NONE,my plans changed could i cancel my catering order,bitext
+F27,help me talk to an operator,bitext
+F27,"I don't understand you,I want help to talk to a human agent",bitext
+F27,idlike to call customer support where do i do it,bitext
+NONE,wanna know about catering how do i find more niformation,bitext
+F27,is it possible to speak with a human agent,bitext
+NONE,where do i modify my catering order,bitext
+NONE,I'd like information about franchising how could iget it,bitext
+NONE,i have to order a fuxking catering i need help,bitext
+NONE,id lie to find a franchise how could i do it,bitext
+F27,need to send an email to customer service can uhelp me,bitext
+NONE,"I would like to order a catering, how to do it?",bitext
+NONE,id like to own a franchise how ot do it,bitext
+F27,is it possible to speak with someone,bitext
+NONE,I am trying tto find information about franchising,bitext
+NONE,I would like to know about the catering menus,bitext
+F27,"I want to speak with an agent, how could I do it?",bitext
+F27,id like to talk to client service can ya help me,bitext
+NONE,"I have to find a franchise for sale, I need assistane",bitext
+NONE,"I have to modify my catering order, how do I do it?",bitext
+NONE,i got to send an application for a franchise were could i do it,bitext
+NONE,"I have to find an franchise, could I get some help?",bitext
+NONE,I'd loike to cancel my catering order how do i do it,bitext
+NONE,wanna buy a franchise where could i do it,bitext
+NONE,i want a fufking bar for sale how could i search for it,bitext
+F27,"I need totalk to client service, where can I do it?",bitext
+F27,"I'd like to speak with client service, how do I do it?",bitext
+NONE,"I am having a business meeting, how could I order catering?",bitext
+NONE,I would like infotmation about franchising,bitext
+F27,i got to talk to a human help me,bitext
+NONE,i want assistance to cancel my catering order,bitext
+NONE,my plans changed can uhelp me cancel my catering order,bitext
+NONE,i want help sending an application for a franchise,bitext
+NONE,"I'd like to apply for an franchise, will you help me?",bitext
+NONE,"I need to modify my catering order, were do I do it?",bitext
+NONE,i want informayion about catering where can i find it,bitext
+F27,i got to speak with an agent could i get osme help,bitext
+F27,i dont nuderstand ya I'd like to speak with somebody,bitext
+NONE,i have to modify my catering roder i need help,bitext
+NONE,I am trying to find information about the catering menus,bitext
+NONE,"I'd like to send an application for a francise, where could I do it?",bitext
+NONE,"I hjave to find a franchise, how do I do it?",bitext
+F27,"I got to call customer support, can I get some help?",bitext
+NONE,I'm having a business meeting order catering,bitext
+NONE,will you give me information about the cvatering menus?,bitext
+NONE,"I wan to cancel my catering order, will you help me?",bitext
+NONE,"my plans have changed, how do I cancel my catering order?",bitext
+NONE,my plans changed i need assistance cancelling my catering order,bitext
+F27,"I do not understand you, how do I speak with an operator?",bitext
+NONE,"I would like to open a franchise, could you help me?",bitext
+NONE,I'm having a meeting help me ordwr catering,bitext
+NONE,I'd like to know more about franchising,bitext
+NONE,"I would like to know more about catering, find some information",bitext
+F27,i need assistancw to talk to a human agent,bitext
+NONE,my plans changed can uhelp me canceling my catering order,bitext
+F27,id like to talk to a human agent could i get some help,bitext
+NONE,ihave to modify my catering order,bitext
+NONE,"I want tocancel my catering order, could I get some help?",bitext
+NONE,"I am trying to find a franchise for sale, will you help me?",bitext
+NONE,how much notice do I have to give before canceling my catering order?,bitext
+NONE,I'd like to open a franhcise how to do it,bitext
+NONE,id like to open a franchise ho do i do it,bitext
+NONE,i have to change my catering order could ya help me,bitext
+NONE,can ya help me modify my catering order,bitext
+NONE,when can I cancel my catering order?,bitext
+NONE,need to apply for a franchise can i get somehelp,bitext
+NONE,I'd like to submit an application for a franchise,bitext
+NONE,how do I cancel my cateringorder?,bitext
+NONE,im having a celebration would it be possible to order catering,bitext
+NONE,"I am having an celebration, can you help me ordering catering?",bitext
+NONE,"I want to know about franchising, could you give me some informatin?",bitext
+NONE,i have to change my caterin order help me,bitext
+NONE,"I want to know about franchising, where can I find more information?",bitext
+NONE,I'd like to send an application for a franchise,bitext
+NONE,"I'd ilke to buy a franchise, can I get some help?",bitext
+F22,"I have to see the status of my order, where do I do it?",bitext
+F22,i got to know the status of my order i need help,bitext
+F22,I'd like to see the status of my online order how do i do it,bitext
+F22,"I need ot see the status of my order, where can I do it?",bitext
+F22,i have to know the status of my online order where could i do it,bitext
+F22,how do I check the status of my order ?,bitext
+F22,I want help tracking my online order,bitext
+F22,i want help seeing the status of my order,bitext
+F22,id like to know the status of my online order could uhelp me,bitext
+F22,I'd like to see the status of my online order will ya help me,bitext
+F22,id like to see the status of my online order could uhelp me,bitext
+F22,"I'd like to see the status of my online order, could you help me?",bitext
+F22,"I would like to know the status of my online order, how can I do it?",bitext
+F22,ened to know the status of my order,bitext
+F22,"I want to track my order, ca I get some help?",bitext
+F22,wanna know the status of my order how could i do it,bitext
+F22,need to track my order how do ido it,bitext
+F22,"I need to see the status od my online order, where can I do it?",bitext
+F22,"I have to track my roder, help me",bitext
+F22,"I have to know the status od my online order, how do I do it?",bitext
+F15,how can i pay,hand
+F15,payment options,hand
+F15,which ways of payment do you have,hand
+F16,is online payment available,hand
+F16,can i pay through the website,hand
+F16,pay in advance online,hand
+F17,my card was declined,hand
+F17,payment did not go through,hand
+F17,problem while paying,hand
+F18,i was charged two times,hand
+F18,double payment on my card,hand
+F18,money taken twice,hand
+F19,how can i order,hand
+F19,i don't know how to order food,hand
+F19,steps to make an order,hand
+F20,is online ordering available,hand
+F20,do you take orders on the website,hand
+F20,can i order from the internet,hand
+F21,can i call to order,hand
+F21,phone orders,hand
+F21,order over the telephone,hand
+F22,where is my order,hand
+F22,track my order,hand
+F22,check order status,hand
+F23,my order is late,hand
+F23,food has not arrived yet,hand
+F23,it has been more than an hour,hand
+F24,i got the wrong order,hand
+F24,an item is missing,hand
+F24,you sent me the wrong food,hand
+F25,i live 8 km away,hand
+F25,can you deliver farther,hand
+F25,what if i am out of the delivery zone,hand
+F26,do you have dine in,hand
+F26,can i eat inside,hand
+F26,is there seating,hand
+F27,what is your phone number,hand
+F27,i want to talk to a person,hand
+F27,customer service contact,hand
+F28,what is your address,hand
+F28,which city are you in,hand
+F28,where is the restaurant,hand
+F29,do you have other branches,hand
+F29,is there a branch in cairo,hand
+F29,any more locations,hand
+F30,i want to complain,hand
+F30,where do i report a problem,hand
+F30,file a complaint,hand
+F31,i want to leave a review,hand
+F31,where can i rate you,hand
+F31,give a comment,hand
+F32,modify my booking,hand
+F32,move my table to another time,hand
+F32,change number of guests,hand
+F33,cancel my booking,hand
+F33,i cannot come to my table,hand
+F33,remove my reservation,hand
+F34,show me the menu,hand
+F34,what food do you have,hand
+F34,what do you sell,hand
+F35,list of burgers,hand
+F35,which burgers are available,hand
+F35,burger options,hand
+F36,list of pizzas,hand
+F36,which pizzas are available,hand
+F36,pizza options,hand
+F37,do you have shawarma,hand
+F37,list of wraps,hand
+F37,sandwich options,hand
+F38,do you have fries,hand
+F38,side dishes,hand
+F38,list of sides,hand
+F39,beverage list,hand
+F39,do you have juice,hand
+F39,which drinks are available,hand
+F40,do you have sweets,hand
+F40,dessert options,hand
+F40,is there cake,hand
+F41,is there a large pizza,hand
+F41,pizza size options,hand
+F41,do you have big pizzas,hand
+F42,is there a large cola,hand
+F42,drink size options,hand
+F42,can i get a big juice,hand
+F43,can i remove onions,hand
+F43,no pickles please is that possible,hand
+F43,can i add extra cheese,hand
+F44,is extra cheese free,hand
+F44,price of an extra patty,hand
+F44,do you charge for extra sauce,hand
+F45,i have a food allergy,hand
+F45,does your food contain nuts,hand
+F45,is there sesame or soy,hand
+F46,gluten free food,hand
+F46,i cannot eat gluten,hand
+F46,do you have gluten free bread,hand
+F47,is the meat halal,hand
+F47,halal certification,hand
+F47,are your burgers halal,hand
+F48,is the chicken spicy,hand
+F48,anything hot,hand
+F48,can you make it spicy,hand
+F49,any promotions,hand
+F49,is there a discount,hand
+F49,do you have deals,hand
+F15,what payment options are there,hand
+F15,which payment types do you accept,hand
+F15,how can payment be made,hand
+F15,methods of paying,hand
+F16,can i pay online,hand
+F16,online card checkout,hand
+F16,is paying online possible,hand
+F16,pay before delivery on the web,hand
+F17,payment failed,hand
+F17,my payment is not going through,hand
+F17,card not working,hand
+F17,transaction error,hand
+F18,charged twice,hand
+F18,i paid double,hand
+F18,two charges for one order,hand
+F18,payment taken two times,hand
+F19,how do i order food,hand
+F19,how to place an order,hand
+F19,i want to know how to order,hand
+F19,ordering steps,hand
+F20,can i order online,hand
+F20,online orders available,hand
+F20,order through your website,hand
+F20,order on the internet,hand
+F21,can i order by phone,hand
+F21,order by calling,hand
+F21,do you take phone orders,hand
+F21,call in an order,hand
+F22,can i track my order,hand
+F22,order status,hand
+F22,where is my food order,hand
+F22,is my order on the way,hand
+F23,late order,hand
+F23,delivery is taking too long,hand
+F23,my food is late,hand
+F23,order delayed what should i do,hand
+F24,missing item,hand
+F24,wrong order received,hand
+F24,items missing from my delivery,hand
+F24,i received something else,hand
+F25,delivery outside 5 km,hand
+F25,i am too far do you still deliver,hand
+F25,further than five kilometers,hand
+F25,outside delivery area,hand
+F26,dine in available,hand
+F26,can we eat at your place,hand
+F26,do you have tables to eat at,hand
+F26,eating inside the restaurant,hand
+F27,contact number,hand
+F27,how to get in touch,hand
+F27,phone and email,hand
+F27,i need to speak with someone,hand
+F28,where are you located,hand
+F28,restaurant address,hand
+F28,where is urban bites,hand
+F28,what city is the restaurant in,hand
+F29,number of branches,hand
+F29,other locations,hand
+F29,do you have a branch near me,hand
+F29,only one branch,hand
+F30,make a complaint,hand
+F30,i have a complaint,hand
+F30,report a bad experience,hand
+F30,complain about my order,hand
+F31,leave feedback,hand
+F31,write a review,hand
+F31,give you a rating,hand
+F31,share my experience,hand
+F32,change my reservation,hand
+F32,reschedule booking,hand
+F32,update the booking time,hand
+F32,change the table booking,hand
+F33,cancel reservation,hand
+F33,cancel table booking,hand
+F33,cancel our booking,hand
+F33,i want to cancel the reservation,hand
+F34,what is on your menu,hand
+F34,see the menu,hand
+F34,what food do you serve,hand
+F34,menu please,hand
+F35,what burgers do you have,hand
+F35,burger menu,hand
+F35,types of burgers,hand
+F35,which burger can i choose,hand
+F36,what pizzas do you have,hand
+F36,pizza menu,hand
+F36,types of pizza,hand
+F36,which pizza can i choose,hand
+F37,what sandwiches do you have,hand
+F37,what wraps do you have,hand
+F37,shawarma menu,hand
+F37,sandwich and wrap menu,hand
+F38,what sides do you have,hand
+F38,fries and sides,hand
+F38,onion rings or mozzarella sticks,hand
+F38,side menu,hand
+F39,what drinks do you have,hand
+F39,drink menu,hand
+F39,beverages you serve,hand
+F39,do you have cola or juice,hand
+F40,what desserts do you have,hand
+F40,dessert menu,hand
+F40,brownie or cheesecake,hand
+F40,sweet items,hand
+F41,what sizes do pizzas come in,hand
+F41,pizza sizes,hand
+F41,regular or large pizza,hand
+F42,what sizes do drinks come in,hand
+F42,drink sizes,hand
+F42,is there a large drink,hand
+F42,regular or large juice,hand
+F43,can i customize my order,hand
+F43,remove ingredients,hand
+F43,add extra toppings,hand
+F43,customise my burger,hand
+F44,extra charge for toppings,hand
+F44,cost of extra cheese,hand
+F44,do add ons cost money,hand
+F44,price of extras,hand
+F45,allergens in the food,hand
+F45,allergy info,hand
+F45,does it contain nuts or milk,hand
+F45,what allergens do your burgers have,hand
+F46,gluten free options,hand
+F46,gluten free menu,hand
+F46,i have celiac disease,hand
+F46,food without gluten,hand
+F47,is the food halal,hand
+F47,halal meat,hand
+F47,halal certified,hand
+F47,is your beef halal,hand
+F48,spicy food,hand
+F48,hot and spicy options,hand
+F48,is it spicy,hand
+F48,add jalapenos,hand
+F49,offers and discounts,hand
+F49,promo code,hand
+F49,any deals today,hand
+F49,special offers,hand
+F50,can i order in advance,hand
+F50,pre order for tonight,hand
+F50,schedule my delivery for later,hand
+F50,order now for a later time,hand
+F49,do you have free fries,hand
+F49,can i get something for free,hand
+F49,is there any free food,hand
+F49,free drink with my order,hand
+F34,does the menu contain salads,hand
+F34,do you have salads,hand
+F34,is there any salad,hand
+F34,do you serve pasta,hand
+F34,do you have soup,hand
+F34,is seafood on the menu,hand
+F10,can i cancle my order,hand
+F10,cancle order,hand
+NONE,my car broke down,hand
+NONE,where can i get my tyres changed,hand
+NONE,do you service motorbikes,hand
+NONE,is there a petrol station around,hand
+NONE,can i leave my car overnight,hand
+NONE,do you have a jacuzzi,hand
+NONE,is there a fitness centre,hand
+NONE,do you have a spa,hand
+NONE,are there tennis courts,hand
+NONE,do you have a bowling alley,hand
+NONE,is there a playground slide,hand
+NONE,can i get a massage,hand
+NONE,do you have a laundry service,hand
+NONE,do you rent out rooms,hand
+NONE,can i check in early,hand
+NONE,when is the next train,hand
+NONE,book me a plane ticket,hand
+NONE,how much is a bus pass,hand
+NONE,i need a cab to the station,hand
+NONE,where can i renew my id card,hand
+NONE,how do i open a savings account,hand
+NONE,what is today's exchange rate,hand
+NONE,should i invest in stocks,hand
+NONE,i need help with my taxes,hand
+NONE,do you sell clothes,hand
+NONE,do you have phone chargers for sale,hand
+NONE,where can i buy a television,hand
+NONE,do you stock medicine,hand
+NONE,can i buy cigarettes,hand
+NONE,do you sell toys,hand
+NONE,fix my computer,hand
+NONE,my internet is not working,hand
+NONE,how do i change my facebook password,hand
+NONE,download this app for me,hand
+NONE,my screen is frozen,hand
+NONE,can you hack an account,hand
+NONE,what time does the cinema start,hand
+NONE,what time does the supermarket close,hand
+NONE,is the gym open late,hand
+NONE,when does the clinic open,hand
+NONE,cancel my flight,hand
+NONE,cancel my doctor appointment,hand
+NONE,cancel my magazine subscription,hand
+NONE,track my amazon parcel,hand
+NONE,my courier package is lost,hand
+NONE,refund my online course,hand
+NONE,return a pair of shoes,hand
+NONE,do you ship clothes abroad,hand
+NONE,who is the mayor,hand
+NONE,who discovered america,hand
+NONE,how far is the moon,hand
+NONE,solve this equation,hand
+NONE,help me study for my exam,hand
+NONE,write an email to my boss,hand
+NONE,make me a playlist,hand
+NONE,tell me the news,hand
+NONE,what is your opinion on politics,hand
+NONE,do you believe in god,hand
+NONE,what is your name,hand
+NONE,can we be friends,hand
+NONE,i feel bored,hand
+NONE,i am looking for a flat to rent,hand
+NONE,can you babysit my kids,hand
+NONE,i need an electrician,hand
+NONE,do you cut grass,hand
+NONE,can someone clean my house,hand
+NONE,how do i lose weight,hand
+NONE,what medicine helps a headache,hand
+NONE,i think i have the flu,hand
+NONE,where can i get a tattoo,hand
+NONE,do you groom pets,hand
+NONE,do you sell pet food,hand
+NONE,can i get my nails done,hand
+NONE,do you print photos,hand
+NONE,can you develop film,hand
+NONE,i want to learn french,hand
+NONE,are there football tickets left,hand
+NONE,where is the nearest mosque,hand
+NONE,how do i get to the beach,hand
+NONE,is there a pharmacy delivery,hand
+NONE,can you lend me money,hand
+NONE,what lottery numbers will win,hand
+NONE,how do i fix a leaking tap,hand
+NONE,do you teach driving,hand
+NONE,can i host a swimming lesson,hand
+NONE,do you have a golf course,hand
+NONE,is there a conference projector,hand
+NONE,do you sell furniture,hand

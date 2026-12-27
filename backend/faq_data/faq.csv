@@ -1,0 +1,51 @@
+﻿faq_id,category,question,answer,status
+F01,hours,What time do you open?,We open daily at 12 PM.,original
+F02,hours,What time do you close?,We close daily at 12 AM.,original
+F03,delivery,Do you offer delivery?,"Yes, delivery is available within a 5 km radius.",original
+F04,delivery,How much is delivery?,Delivery costs 25 EGP.,original
+F05,ordering,What is the minimum order?,The minimum order value is 100 EGP.,original
+F06,delivery,How long does delivery take?,Estimated delivery time is 30–60 minutes.,original
+F07,ordering,Can I pick up my order?,"Yes, pickup is available.",original
+F08,payment,Do you accept credit cards?,"Yes, we accept card payments.",original
+F09,payment,Do you accept cash?,"Yes, cash is accepted.",original
+F10,orders,Can I cancel my order?,You can cancel before food preparation starts.,original
+F11,orders,Can I modify my order?,You can modify your order before preparation starts.,original
+F12,menu,Do you have vegetarian options?,"Yes, we offer Margherita Pizza, Mushroom Pizza, and several sides.",data
+F13,reservations,Do you take reservations?,"Yes, you can book a table here. Tell me the number of people, the day and the time.",data
+F14,refunds,Do you offer refunds?,Refund requests are reviewed by restaurant management.,original
+F15,payment,What payment methods do you accept?,"We accept cash, card and online payment.",data
+F16,payment,Can I pay online?,"Yes, online payment is one of the payment options.",data
+F17,payment,What should I do if my payment fails?,Call +20 100 000 0000 or email support@urbanbites.example before trying again.,draft
+F18,payment,What if I was charged twice?,Email support@urbanbites.example with your order details so the charge can be reviewed.,draft
+F19,orders,How do I place an order?,"Tell the chatbot the items and quantities, then choose delivery, pickup or dine-in and a payment method.",data
+F20,orders,Can I order online?,"Yes, you can order online for delivery or pickup.",original
+F21,orders,Can I order by phone?,"Yes, you can call +20 100 000 0000.",draft
+F22,orders,How can I track my order?,Call +20 100 000 0000 to ask about the status of your order.,draft
+F23,orders,What if my order is late?,Call +20 100 000 0000. Estimated delivery time is 30 to 60 minutes.,draft
+F24,orders,What if an item is missing or wrong?,Contact us at +20 100 000 0000 or support@urbanbites.example with your order details.,draft
+F25,delivery,Do you deliver outside the 5 km radius?,"No, delivery is only available within 5 km. Pickup is available.",original
+F26,dining,Can I eat at the restaurant?,"Yes, you can choose dine-in.",data
+F27,contact,How can I contact you?,Call +20 100 000 0000 or email support@urbanbites.example.,original
+F28,contact,Where are you located?,"Urban Bites is in Alexandria, Egypt.",original
+F29,contact,How many branches do you have?,"Urban Bites has one branch, in Alexandria.",data
+F30,contact,How can I make a complaint?,Email support@urbanbites.example or call +20 100 000 0000 with your order details.,draft
+F31,contact,How can I leave feedback?,You can tell the chatbot your feedback or email support@urbanbites.example.,draft
+F32,reservations,Can I change my reservation?,Please call +20 100 000 0000 to change your booking.,draft
+F33,reservations,Can I cancel my reservation?,Please call +20 100 000 0000 to cancel your booking.,draft
+F34,menu,What is on the menu?,"We serve burgers, pizza, sandwiches and wraps, sides, desserts and beverages. Other dishes, such as salads or pasta, are not on the menu.",data
+F35,menu,What burgers do you have?,"Classic Beef, Cheese Beef, Double Beef, BBQ Beef, Mushroom Swiss, Crispy Chicken and Grilled Chicken burgers.",data
+F36,menu,What pizzas do you have?,"Margherita, Chicken, Pepperoni, Mushroom and BBQ Chicken pizza.",data
+F37,menu,What sandwiches and wraps do you have?,"Chicken Shawarma, Beef Shawarma and Crispy Chicken wraps, plus Grilled Chicken and Philly Beef sandwiches.",data
+F38,menu,What sides do you have?,"Regular, large and cheese fries, onion rings, mozzarella sticks and chicken nuggets.",data
+F39,menu,What drinks do you have?,"Cola, orange juice, bottled water, lemon mint, iced tea and milkshake.",data
+F40,menu,What desserts do you have?,"Chocolate brownie, cheesecake and chocolate cookie.",data
+F41,menu,Which pizza sizes do you offer?,Pizzas come in regular and large.,data
+F42,menu,Which drink sizes do you offer?,Drinks come in regular and large.,data
+F43,menu,Can I customize my order?,"Burgers, pizzas and sandwiches can be customized, for example no onions, extra cheese or sauce on the side.",data
+F44,menu,Do extras cost more?,Charges for extras are not confirmed yet. Please ask when you order.,draft
+F45,menu,What allergens are in your food?,"Common allergens include gluten, milk, egg, mustard, soy and sesame. Tell us about any allergy before ordering.",data
+F46,menu,Do you have gluten-free options?,"Burgers, pizzas and wraps contain gluten. Items with no declared allergens include plain fries and most drinks. We cannot guarantee no cross-contact.",draft
+F47,menu,Is your food halal?,We cannot confirm certification here. Please call +20 100 000 0000.,draft
+F48,menu,Do you have spicy food?,"You can add extra jalapenos. For the spice level of a specific item, please ask us.",draft
+F49,menu,Do you have offers or discounts?,There are no offers listed at the moment. Please call us to check.,draft
+F50,orders,Can I schedule an order for later?,Please call +20 100 000 0000 to ask about ordering for a later time.,draft
