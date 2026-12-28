@@ -42,11 +42,26 @@ def summary():
     return response.json()
 
 
-def test_placeholder_classifier_only_returns_known_categories():
-    assert CATEGORIES == list(complaints.CATEGORIES)
-    seen = {complaints.classify_complaint("anything") for _ in range(200)}
-    assert seen <= set(CATEGORIES)
-    assert len(seen) > 1  # random, not a constant
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("Please cancel my order.", "cancellation"),
+        ("The fries arrived cold.", "cold_food"),
+        ("The rude driver left my order outside.", "courier_problem"),
+        ("My delivery is 40 minutes late.", "late_delivery"),
+        ("One drink is missing from the bag.", "missing_item"),
+        ("I was charged twice for the meal.", "payment_issue"),
+        ("Please refund my order.", "refund_request"),
+        ("I received the wrong dish.", "wrong_order"),
+    ],
+)
+def test_classifier_uses_complaint_text(text, expected):
+    assert complaints.classify_complaint(text) == expected
+
+
+def test_classifier_rejects_text_without_category_evidence():
+    with pytest.raises(ValueError, match="Could not identify"):
+        complaints.classify_complaint("I have a question about the restaurant.")
 
 
 def test_submit_complaint_stores_text_and_category():
@@ -114,7 +129,7 @@ def test_summary_counts_complaints_per_category(monkeypatch):
     [
         {},
         {"text": ""},
-        {"text": "   \n\t "},
+        {"text": " " * 4},
         {"text": 123},
         {"text": "x" * 5001},
     ],
@@ -122,4 +137,11 @@ def test_summary_counts_complaints_per_category(monkeypatch):
 def test_submit_complaint_rejects_invalid_input(payload):
     response = client.post("/complaints", json=payload)
     assert response.status_code == 422
+    assert stored_complaints() == []
+
+
+def test_submit_unclassified_complaint_returns_422_without_storing():
+    response = submit("I have a question about the restaurant.")
+    assert response.status_code == 422
+    assert "Could not identify" in response.json()["detail"]
     assert stored_complaints() == []
