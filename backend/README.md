@@ -4,7 +4,7 @@ FastAPI backend for Urban Bites. All routes live in `main.py`, each feature is i
 
 Features:
 - **Reviews** (`reviews.py`): each submitted review is analyzed by the sentiment model (`sentiment.py` + `tfidf_logistic_regression.joblib`, preprocessing from `../sentiment_classification.ipynb`) and the aspect-based model (`aspect_sentiment.py` + `best_real_validation.pt` + `bert/`, a BERT multi-head model ported from the team's `predict.py`), stored in SQLite, and summarized by an aggregate endpoint.
-- **Complaints** (`complaints.py`): submitted complaints are stored in SQLite with a category and summarized per category. The classifier is a **placeholder** that picks a random category until the complaints notebook is available.
+- **Complaints** (`complaints.py`): submitted complaints are stored in SQLite with a category and summarized per category. The classifier uses a deterministic weighted keyword baseline to map complaint text to one of eight categories. Unsupported text returns HTTP 422. The baseline has no trained confidence and should be replaced with a validated supervised model when labeled complaint data is available.
 - **Order & table-booking chatbot** (`chatbot.py` + `chatbot_data/` + `chatbot_models/`), ported from `../Baseline_Chatbot (1).ipynb`. Confirmed orders/bookings are saved to a small SQLite database (`db.py`), and questions asked outside a flow are answered from the FAQ retriever (`faq.py` + `faq_data/`).
 
 ## Run
