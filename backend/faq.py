@@ -1,8 +1,12 @@
-"""Task 5 - FAQ retrieval for Urban Bites (sentence embeddings, TF-IDF as backup).
+"""Task 5 - FAQ retrieval for Urban Bites (BGE-small embeddings, TF-IDF as backup).
 
-Moved from the repo-root ``faq.py``; only the chatbot calls it (no API route).
-When the dialog manager has no order/booking flow running, question-like
-messages are answered from the FAQ knowledge base in ``faq_data/``.
+Ports the Task 5 notebook logic (``../task5_bge.py``): the index combines
+``faq_data/`` with price questions generated from the menu, and the patterns
+below let the chatbot tell FAQ questions apart from order/booking requests
+(``is_question``, ``REQUEST``, ``BOOKING``, ``FAQ_INTENTS``). The chatbot calls
+``faq_answer`` for those questions at any point in the conversation, even while
+an order or booking is in progress (it then resumes the pending question).
+Only the chatbot uses this module (no API route).
 
 The retriever is built when this module is imported, i.e. at backend startup
 (loading BGE-small takes ~25-40s on a cold start, so the server takes a bit longer
@@ -21,8 +25,19 @@ from sklearn.pipeline import make_union
 
 from preprocessing import clean_faq_text as clean
 
-DATA_DIR = Path(__file__).resolve().parent / "faq_data"
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "faq_data"
+MENU_PATH = BASE_DIR / "chatbot_data" / "reference" / "menu_dictionary.csv"
 FALLBACK = "I'm not sure. Please contact support@urbanbites.example or +20 100 000 0000."
+
+# Task 5 routing rules (same patterns as task5_bge.py).
+FAQ_INTENTS = {"ask_faq", "ask_menu"}
+QUESTION = re.compile(
+    r"\?\s*$|^(what|whats|when|where|which|who|why|how|do|does|is|are|can|could|may|will|any)\b",
+    re.I,
+)
+REQUEST = re.compile(r"\b((can|could|may) (i|we) (get|have)|i want|i'd like|gimme)\b", re.I)
+BOOKING = re.compile(r"\b(book|reserve)\b.*\btable\b|\btable for\b", re.I)
 
 
 def read(name):
@@ -30,9 +45,7 @@ def read(name):
 
 
 def is_question(text):
-    low = text.strip().lower()
-    return low.endswith("?") or bool(re.match(
-        r"(what|whats|when|where|who|how|do|does|is|are|can|could|may|will|any)\b", low))
+    return bool(QUESTION.search(text.strip()))
 
 
 # Foods customers may ask about that are not on the menu. Update this if the menu changes.
@@ -51,9 +64,26 @@ def missing_food(text):
     return None
 
 
+def menu_prices(menu):
+    """Price questions generated from the menu (faq.csv does not cover them)."""
+    return pd.DataFrame(
+        [
+            (
+                f"MENU-{r.product_id}",
+                f"How much is the {r.product_name}?",
+                f"{r.product_name} costs {r.price} EGP.",
+            )
+            for r in menu.itertuples()
+        ],
+        columns=["faq_id", "question", "answer"],
+    )
+
+
 class Retriever:
     def __init__(self):
-        self.kb = read("faq.csv").set_index("faq_id")
+        kb = read("faq.csv").set_index("faq_id")
+        menu = pd.read_csv(MENU_PATH, encoding="utf-8-sig", keep_default_na=False)
+        self.kb = pd.concat([kb, menu_prices(menu).set_index("faq_id")])
         official = self.kb.reset_index()[["faq_id", "question"]].rename(columns={"question": "text"})
         self.index = pd.concat([official, read("variations.csv")], ignore_index=True)
         model = None

@@ -5,8 +5,10 @@ intent classifier, a rule/feature-based NER model, and a slot-filling dialog
 manager for food orders and table bookings.
 
 Confirming an order or booking stores its summary text in SQLite (``db.py``)
-and returns a reference. Messages that do not start an order/booking are
-answered from the FAQ retriever (``faq.py``) when it has a confident match.
+and returns a reference. FAQ questions (``faq.py``) are answered from the FAQ
+retriever at any point in the conversation - including mid-order/booking, in
+which case the pending question is asked again afterwards - unless the message
+is an order or booking request.
 
 Conversation state is stateless on the server: every reply returns the updated
 state, which the client sends back with the next message.
@@ -28,7 +30,13 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline, make_union
 
 import db
-from faq import faq_answer, is_question
+from faq import (
+    BOOKING as BOOKING_RE,
+    FAQ_INTENTS,
+    REQUEST as REQUEST_RE,
+    faq_answer,
+    is_question,
+)
 from preprocessing import normalize_text as norm, tokenize
 
 random.seed(42)
@@ -473,6 +481,20 @@ class Bot:
         self.reference = None
         if not text:
             return "Please type a message."
+        # FAQ (Task 5): question-like messages, or ask_faq/ask_menu messages when no
+        # flow is open, are answered from the FAQ unless they request food or a table.
+        # If an order/booking is in progress, the pending question is asked again.
+        if (
+            not REQUEST_RE.search(text)
+            and not BOOKING_RE.search(text)
+            and (
+                is_question(text)
+                or (self.flow is None and intent_model.predict([text])[0] in FAQ_INTENTS)
+            )
+        ):
+            answer = faq_answer(text)
+            if answer:
+                return answer if self.flow is None else f"{answer}\n{self.next_step()}"
         if re.fullmatch(
             r"(cancel|reset|start over|stop)( (the |my )?(order|booking|reservation))?[.!]?",
             low,
@@ -521,16 +543,17 @@ class Bot:
         items, unclear = parse_items(text)
         if self.flow is None:
             intent = intent_model.predict([text])[0]
-            booking = intent == "make_reservation" or re.search(
-                r"\b(book|reserve)\b.*\btable\b|\btable for\b", low
+            booking = intent == "make_reservation" or bool(BOOKING_RE.search(text))
+            # Unanswered questions must not start an order flow; food/table requests do.
+            asking = (
+                is_question(text) and not REQUEST_RE.search(text) and not BOOKING_RE.search(text)
             )
             if booking:
                 self.flow = "booking"
-            elif (
+            elif not asking and (
                 items
                 or (
                     intent == "place_order"
-                    and not is_question(text)
                     and re.search(r"\b(order|food|eat|hungry|deliver\w*)\b", low)
                 )
                 or (

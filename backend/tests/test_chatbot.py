@@ -5,6 +5,7 @@ import sqlite3
 import pytest
 from fastapi.testclient import TestClient
 
+import chatbot
 import db
 from main import app
 
@@ -169,6 +170,101 @@ def test_chatbot_answers_faq_questions():
         assert expected in body["reply"], (question, body["reply"])
         assert body["reference"] is None
         assert body["state"]["flow"] is None
+
+
+def test_chatbot_answers_faq_by_intent_without_question_mark():
+    # No "?" and no question word: routed to the FAQ by the ask_faq / ask_menu intent.
+    for message, expected in [
+        ("opening hours", "We open daily at 12 PM."),
+        ("vegetarian options", "Yes, we offer Margherita Pizza, Mushroom Pizza, and several sides."),
+        ("menu", "We serve burgers, pizza, sandwiches and wraps"),
+    ]:
+        body = post(message).json()
+        assert expected in body["reply"], (message, body["reply"])
+        assert body["reference"] is None
+        assert body["state"]["flow"] is None
+
+
+def test_chatbot_menu_price_questions():
+    for question, expected in [
+        ("how much is the Cheese Beef Burger?", "Cheese Beef Burger costs 180 EGP."),
+        ("How much is the Cola?", "Cola costs 35 EGP."),
+        ("how much is the Double Beef Burger?", "Double Beef Burger costs 225 EGP."),
+    ]:
+        body = post(question).json()
+        assert body["reply"] == expected, (question, body["reply"])
+        assert body["reference"] is None
+
+
+def test_chatbot_faq_mid_booking_resumes_flow():
+    first = post("I want to book a table").json()
+    assert first["reply"] == "For how many people?"
+    asked = post("what pizzas do you have?", first["state"]).json()
+    assert asked["reply"] == (
+        "Margherita, Chicken, Pepperoni, Mushroom and BBQ Chicken pizza.\n"
+        "For how many people?"
+    )
+    assert asked["state"]["flow"] == "booking"
+    assert asked["state"]["waiting"] == "people"
+    assert asked["reference"] is None
+
+    state = asked["state"]
+    for message, reply in [("4", "Which day?"), ("tomorrow", "What time?")]:
+        body = post(message, state).json()
+        assert body["reply"] == reply
+        state = body["state"]
+    confirm = post("8 pm", state).json()
+    assert "Table for 4, tomorrow at 8 pm" in confirm["reply"]
+    done = post("yes", confirm["state"]).json()
+    assert done["reply"] == "Booking request recorded. Reference: RSV-0001."
+    assert done["reference"] == "RSV-0001"
+
+
+def test_chatbot_faq_and_price_mid_order_resumes_flow():
+    first = post("I want 2 cheese burgers and a coke").json()
+    assert first["reply"] == "Delivery, pickup or dine-in?"
+
+    hours = post("when do you open?", first["state"]).json()
+    assert hours["reply"] == "We open daily at 12 PM.\nDelivery, pickup or dine-in?"
+    assert hours["state"]["flow"] == "order"
+    assert hours["state"]["waiting"] == "order_type"
+    assert hours["state"]["items"] == first["state"]["items"]
+    assert hours["reference"] is None
+
+    price = post("how much is the Cola?", hours["state"]).json()
+    assert price["reply"] == "Cola costs 35 EGP.\nDelivery, pickup or dine-in?"
+    assert price["state"]["waiting"] == "order_type"
+
+    body = post("pickup", price["state"]).json()
+    assert body["reply"] == "How will you pay: cash, card or online?"
+    body = post("card", body["state"]).json()
+    assert "2 x Cheese Beef Burger" in body["reply"]
+    assert "1 x Cola" in body["reply"]
+    assert "pickup, pay by card" in body["reply"]
+
+
+def test_chatbot_unanswered_question_mid_flow_keeps_flow():
+    first = post("I want to book a table").json()
+    body = post("who won the football match?", first["state"]).json()
+    assert body["reply"] == "Sorry, I did not get that. For how many people?"
+    assert body["state"]["flow"] == "booking"
+    assert body["state"]["waiting"] == "people"
+
+
+def test_chatbot_unanswered_item_question_does_not_start_order_flow(monkeypatch):
+    monkeypatch.setattr(chatbot, "faq_answer", lambda text: None)
+    body = post("do you have the burger with bacon?").json()
+    assert body["reply"] == "Sorry, I did not understand. I can take a food order or book a table."
+    assert body["state"]["flow"] is None
+    assert body["state"]["unclear"] == []
+
+
+def test_chatbot_food_request_question_still_starts_order_flow():
+    # "can I get ..." is a request, so it is not answered by the FAQ.
+    body = post("can I get a burger?").json()
+    assert "Which one do you mean by 'burger'?" in body["reply"]
+    assert body["state"]["flow"] == "order"
+    assert body["reference"] is None
 
 
 def test_chatbot_cancel_resets_conversation():

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f3">
+  <meta name="description" content="Order from Urban Bites through the chatbot, share your review, or report a problem.">
+  <title>Urban Bites | Order, Review &amp; Complaints</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Urban Bites home"><span class="brand-mark">🍃</span><span>Urban Bites<small>FRESH, MADE FOR YOU</small></span></a>
+    <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#order">Order</a><a href="#review">Write a review</a><a href="#complaint">Complaint</a><a href="manage.html">Manage</a></nav>
+    <a class="top-order" href="#order">Start an order <span>→</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> A simpler way to order and share feedback</span>
+        <h1>Your next meal<br>is just a <em>message away.</em></h1>
+        <p>Order through our chatbot, tell us about your experience, or report a problem. We’re here to make every visit better.</p>
+        <div class="hero-actions"><a class="button primary" href="#order">Order with the chatbot <span>→</span></a><a class="button secondary" href="#review">Write a review</a></div>
+        <div class="hero-note"><span>Everything in one place:</span><b>your order and your feedback</b></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of the restaurant platform">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="food-plate"><span class="food-emoji">🍃</span></div>
+        <div class="floating-card card-rating"><span class="rating-star">💬</span><span><b>Order by chat</b><small>Menu, prices, delivery &amp; hours</small></span></div>
+        <div class="floating-card card-fresh"><span>✎</span><span><b>Share your review</b><small>Sentiment &amp; aspect analysis</small></span></div>
+        <span class="leaf leaf-one">✿</span>
+        <span class="leaf leaf-two">✦</span>
+      </div>
+    </section>
+
+    <section class="choose-section" aria-labelledby="chooseTitle">
+      <div class="section-heading"><span class="eyebrow">We’re listening</span><h2 id="chooseTitle">What would you like to do?</h2><p>Choose a path and we’ll take it from there.</p></div>
+      <div class="choice-grid">
+        <a class="choice-card order-choice" href="#order"><span class="choice-icon">💬</span><span class="choice-tag">Quick and easy</span><h3>Order through chat</h3><p>Tell us what you’re looking for. The chatbot guides you through the menu, your order or a table booking, and answers questions along the way.</p><span class="choice-link">Start a conversation <b>→</b></span><span class="choice-decoration">✳</span></a>
+        <a class="choice-card review-choice" href="#review"><span class="choice-icon">⭐</span><span class="choice-tag">Your feedback matters</span><h3>Share a review</h3><p>Have you visited us before? Tell us how it went and see the sentiment and aspect analysis right away.</p><span class="choice-link">Write a review <b>→</b></span><span class="choice-decoration">♡</span></a>
+        <a class="choice-card complaint-choice" href="#complaint"><span class="choice-icon">!</span><span class="choice-tag">We’ll make it right</span><h3>Report a problem</h3><p>Late delivery, missing item or wrong order? Describe what happened and it is sorted into the right complaint category.</p><span class="choice-link">File a complaint <b>→</b></span><span class="choice-decoration">✶</span></a>
+      </div>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="section-heading"><span class="eyebrow">Your ordering assistant</span><h2>Order in a few messages</h2><p>Order food, book a table, or ask about the menu, prices, delivery and opening hours — even in the middle of an order.</p></div>
+      <div class="chat-card">
+        <div class="chat-header"><div class="bot-avatar">🍃</div><div class="chat-title"><strong>Urban Bites Assistant</strong><span><i></i> Online</span></div><span class="demo-badge live">AI assistant</span></div>
+        <div class="chat-messages" id="chatMessages" aria-live="polite">
+          <div class="message bot-message"><span class="message-avatar">🍃</span><div class="bubble">Welcome to Urban Bites! I can take a food order, book a table, or answer questions about the menu, prices, delivery and opening hours.</div></div>
+          <div class="quick-replies" id="quickReplies">
+            <button data-message="I'd like to place an order">I'd like to order</button>
+            <button data-message="What is on the menu?">Show me the menu</button>
+            <button data-message="How much is the Cheese Beef Burger?">Ask a price</button>
+            <button data-message="Book a table for 4 tomorrow at 8 pm">Book a table</button>
+          </div>
+        </div>
+        <form class="chat-form" id="chatForm"><input id="chatInput" type="text" autocomplete="off" placeholder="Type your message..." aria-label="Type your message"><button aria-label="Send message" type="submit">→</button></form>
+        <p class="chat-hint">Orders and bookings are saved when you confirm. Questions are answered at any point without losing your order.</p>
+      </div>
+    </section>
+
+    <section class="review-section" id="review">
+      <div class="review-copy">
+        <span class="eyebrow">Every review counts</span>
+        <h2>How was your experience?</h2>
+        <p>Your feedback helps us make the food and service better.</p>
+        <div class="review-promise"><span>♥</span> Live sentiment &amp; aspect analysis</div>
+      </div>
+      <form class="review-form" id="reviewForm">
+        <label class="form-label">Your rating</label>
+        <div class="star-picker" role="radiogroup" aria-label="Choose a star rating">
+          <button type="button" data-rating="1" aria-label="1 star">★</button>
+          <button type="button" data-rating="2" aria-label="2 stars">★</button>
+          <button type="button" data-rating="3" aria-label="3 stars">★</button>
+          <button type="button" data-rating="4" aria-label="4 stars">★</button>
+          <button type="button" data-rating="5" aria-label="5 stars">★</button>
+        </div>
+        <label class="form-label" for="reviewText">Tell us about your experience</label>
+        <textarea id="reviewText" rows="4" maxlength="5000" placeholder="What did you enjoy? What could we improve?"></textarea>
+        <div class="form-bottom"><span id="reviewMessage">Reviews are analyzed for sentiment and aspects as soon as you submit them.</span><button class="button primary" type="submit">Submit review <span>→</span></button></div>
+      </form>
+    </section>
+
+    <section class="review-section complaint-section" id="complaint">
+      <div class="review-copy">
+        <span class="eyebrow">Something went wrong?</span>
+        <h2>Report a problem</h2>
+        <p>Tell us what happened with your order and our classifier will place it in the right category for the team.</p>
+        <div class="review-promise complaint-promise"><span>!</span> Categorized automatically on submit</div>
+      </div>
+      <form class="review-form complaint-form" id="complaintForm">
+        <label class="form-label" for="complaintText">What happened?</label>
+        <textarea id="complaintText" rows="4" maxlength="5000" placeholder="Example: My order arrived 40 minutes late and the fries were cold."></textarea>
+        <div class="form-bottom"><span id="complaintMessage">Complaints are stored with their predicted category.</span><button class="button primary" type="submit">Submit complaint <span>→</span></button></div>
+      </form>
+    </section>
+
+    <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">🍃</span><span>Urban Bites<small>FRESH, MADE FOR YOU</small></span></a><span>Good food, made with care.</span><a href="#home">Back to top ↑</a></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

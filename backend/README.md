@@ -5,7 +5,7 @@ FastAPI backend for Urban Bites. All routes live in `main.py`, each feature is i
 Features:
 - **Reviews** (`reviews.py`): each submitted review is analyzed by the sentiment model (`sentiment.py` + `tfidf_logistic_regression.joblib`, preprocessing from `../sentiment_classification.ipynb`) and the aspect-based model (`aspect_sentiment.py` + `best_real_validation.pt` + `bert/`, a BERT multi-head model ported from the team's `predict.py`), stored in SQLite, and summarized by an aggregate endpoint.
 - **Complaints** (`complaints.py` + `complaint_classifier.py`): raw complaint text is embedded with BGE and classified into one of eight categories by the trained logistic-regression model; results are stored in SQLite and summarized per category.
-- **Order & table-booking chatbot** (`chatbot.py` + `chatbot_data/` + `chatbot_models/`), ported from `../Baseline_Chatbot (1).ipynb`. Confirmed orders/bookings are saved to a small SQLite database (`db.py`), and questions asked outside a flow are answered from the FAQ retriever (`faq.py` + `faq_data/`, BGE-small embeddings from the Task 5 notebook `../Baseline_Chatbot_Task5.ipynb` + `../task5_bge.py`).
+- **Order & table-booking chatbot** (`chatbot.py` + `chatbot_data/` + `chatbot_models/`), ported from `../Baseline_Chatbot (1).ipynb`. Confirmed orders/bookings are saved to a small SQLite database (`db.py`), and FAQ questions are answered from the Task 5 retriever (`faq.py` + `faq_data/` + menu prices, BGE-small embeddings, ported from `../Baseline_Chatbot_Task5.ipynb` + `../task5_bge.py`) at any point in the conversation.
 
 ## Run
 
@@ -61,6 +61,10 @@ Response:
 - `normalized_text` is the review after collapsing stretched words (`baaaaad` -> `bad`, `amaaaazing` -> `amazing`, ...).
 - The BERT model accepts up to 512 tokens; longer reviews return `422` with a `detail` asking to split the review, and nothing is stored.
 - The BERT model loads lazily on the **first** review submission (can take 30–70s); later requests take milliseconds. Tested with torch 2.9.0, transformers 5.5.4, tokenizers 0.22.1.
+
+### `GET /reviews`
+
+Lists every stored review, oldest first, in the same shape as the `POST /reviews` response (sentiment + aspect analysis included). Returns `[]` when no reviews have been stored. The management page uses it to show each individual review.
 
 ### `GET /reviews/aggregate`
 
@@ -196,7 +200,9 @@ How it behaves:
 - **Booking flow**: people → date → time → confirm.
 - Typing `cancel`, `reset` or `start over` clears the conversation.
 - Ambiguous items (e.g. "a burger") are answered with numbered options.
-- **FAQ**: when no order/booking is in progress, non-order messages (e.g. "when do you open?", "how much is delivery?", "do you have sushi?") are answered from the FAQ knowledge base. Messages that match nothing get the existing "Sorry, I did not understand..." reply. There is no separate FAQ endpoint.
+- **FAQ** (Task 5 routing): question-like messages (ending in `?` or starting with what/when/where/which/who/why/how/do/does/is/are/can/could/may/will/any), and messages whose intent is `ask_faq`/`ask_menu` when no flow is open (e.g. "opening hours", "vegetarian options"), are answered from the FAQ knowledge base. The index also includes price questions generated from the menu (`"how much is the Cheese Beef Burger?"` → `"Cheese Beef Burger costs 180 EGP."`). Food/table requests such as `"can I get a burger"` or `"book a table for 4"` still go to the order/booking flow.
+- **FAQ mid-flow**: a FAQ question asked during an order or booking is answered without losing the flow, and the pending question is asked again (e.g. `"what pizzas do you have?"` → answer + `"For how many people?"`). Questions with no confident FAQ match fall through to the normal bot logic; in particular, an unanswered question never starts an order flow.
+- There is no separate FAQ endpoint.
 - If the database file is deleted, it is recreated empty on the next start.
 
 ### Validation rules
@@ -222,21 +228,21 @@ The first ABSA test loads the BERT model, so the suite takes longer on a cold st
 backend/
   main.py                 # FastAPI app + all routes
   preprocessing.py        # shared text preprocessing (sentiment, chatbot, ABSA, FAQ helpers)
-  reviews.py              # review pipeline: submit (analyze + store) + aggregate
+  reviews.py              # review pipeline: submit (analyze + store), list, aggregate
   complaints.py           # complaint schemas, storage, and summaries
   complaint_classifier.py # lazy BGE encoder + trained category-model inference
   models/complaint_category.joblib # trained eight-class classifier
   sentiment.py            # sentiment analyzer: result schema + TF-IDF/LR inference
   aspect_sentiment.py     # ABSA analyzer: result schemas + BERT inference
   chatbot.py              # chatbot feature: schemas, intent/NER models, Bot, entry point
-  faq.py                  # FAQ retriever, loaded at startup (called by the chatbot only)
+  faq.py                  # FAQ retriever (BGE-small + menu prices) + Task 5 question/request/booking rules; loaded at startup, called by the chatbot only
   db.py                   # SQLite storage: orders, bookings, reviews, complaints (stdlib sqlite3)
   tfidf_logistic_regression.joblib   # sentiment model
   best_real_validation.pt # ABSA weights (438 MB)
   bert/                   # offline BERT config + tokenizer for ABSA
   chatbot_data/           # reference tables, reports, task1_intent, task2_entities
   chatbot_models/         # intent_model.joblib, ner_model.joblib (trained on first run if missing)
-  faq_data/               # faq.csv, variations.csv
+  faq_data/               # faq.csv, variations.csv (price questions are generated from chatbot_data/reference/menu_dictionary.csv)
   urban_bites.db          # created on first run (orders, bookings, analyzed reviews, complaints)
   tests/                  # feature + preprocessing tests
 ```

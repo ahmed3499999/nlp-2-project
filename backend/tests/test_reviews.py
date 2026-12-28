@@ -91,6 +91,22 @@ def test_submit_review_negative_sentiment():
     assert categories["service"]["sentiment"] == "negative"
 
 
+def test_list_reviews_empty_database():
+    response = client.get("/reviews")
+    assert response.status_code == 200
+    assert response.json() == []
+
+
+def test_list_reviews_returns_stored_analyses_in_order():
+    first = submit(SAMPLE).json()
+    second = submit(OVERPRICED).json()
+    response = client.get("/reviews")
+    assert response.status_code == 200
+    body = response.json()
+    assert [review["id"] for review in body] == [first["id"], second["id"]]
+    assert body == [first, second]
+
+
 def test_aggregate_empty_database():
     body = aggregate()
     assert body["total_reviews"] == 0

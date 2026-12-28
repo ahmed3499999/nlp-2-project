@@ -120,6 +120,29 @@ def create_review(text: str) -> dict:
     }
 
 
+def list_stored_reviews() -> list[dict]:
+    """Return all stored reviews with their sentiment + aspect analyses, oldest first."""
+    return [
+        {
+            "id": row["id"],
+            "text": row["text"],
+            "created_at": row["created_at"],
+            "sentiment": {
+                "sentiment": row["sentiment"],
+                "label": row["label"],
+                "confidence": row["confidence"],
+                "probabilities": row["probabilities"],
+            },
+            "aspects": {
+                "normalized_text": row["normalized_text"],
+                "terms": row["terms"],
+                "categories": row["categories"],
+            },
+        }
+        for row in db.list_reviews()
+    ]
+
+
 def aggregate_reviews() -> dict:
     """Aggregate sentiment and aspect results over all stored reviews."""
     rows = db.list_reviews()

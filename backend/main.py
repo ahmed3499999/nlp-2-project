@@ -17,6 +17,7 @@ from reviews import (
     ReviewResponse,
     aggregate_reviews,
     create_review,
+    list_stored_reviews,
 )
 
 app = FastAPI(title="Urban Bites API", version="0.1.0")
@@ -42,6 +43,12 @@ def reviews_create(payload: ReviewRequest):
         return create_review(payload.text)
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc))
+
+
+@app.get("/reviews", response_model=list[ReviewResponse])
+def reviews_list():
+    """List stored reviews with their stored sentiment and aspect analyses."""
+    return list_stored_reviews()
 
 
 @app.get("/reviews/aggregate", response_model=ReviewAggregate)

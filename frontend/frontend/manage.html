@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f3">
+  <meta name="description" content="Manage Urban Bites orders, review analysis and complaint categories.">
+  <title>Urban Bites | Restaurant Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="manage.css">
+  <script src="manage.js" defer></script>
+</head>
+<body class="manage-body">
+  <header class="topbar manage-topbar">
+    <a class="brand" href="index.html" aria-label="Urban Bites customer page"><span class="brand-mark">🍃</span><span>Urban Bites<small>RESTAURANT MANAGEMENT</small></span></a>
+    <nav aria-label="Main navigation"><a href="index.html">Customer page</a><a class="manage-nav-active" href="#orders">Orders</a><a href="#reviews">Review analysis</a><a href="#complaints">Complaints</a></nav>
+    <a class="top-order" href="index.html">View website <span>→</span></a>
+  </header>
+  <main class="manage-main">
+    <section class="manage-heading">
+      <div><span class="eyebrow"><i></i> Restaurant workspace</span><h1>Orders, reviews &amp; complaint management</h1><p>Monitor incoming orders, read customer feedback analysis and track complaint categories.</p></div>
+      <div class="demo-label" id="dataModeLabel"><span></span> Connecting to backend…</div>
+    </section>
+    <section class="manage-stats" aria-label="Summary">
+      <article><span class="stat-icon stat-orders">▤</span><div><small>Total orders</small><strong id="statOrders">—</strong></div></article>
+      <article><span class="stat-icon stat-complaints">!</span><div><small>Complaints logged</small><strong id="statComplaints">—</strong></div></article>
+      <article><span class="stat-icon stat-reviews">★</span><div><small>Reviews analyzed</small><strong id="statReviews">—</strong></div></article>
+      <article><span class="stat-icon stat-rating">◎</span><div><small>Sentiment confidence</small><strong id="statAverage">—</strong></div></article>
+    </section>
+
+    <section class="manage-panel" id="orders">
+      <div class="panel-title-row"><div><h2>Orders</h2><p>Order details and kitchen dispatch.</p></div><span class="small-count">No orders API</span></div>
+      <div class="table-scroll"><table class="manage-table"><thead><tr><th>ORDER ID</th><th>CUSTOMER</th><th>ORDER DETAILS</th><th>CHANNEL</th><th>TIME</th><th>TOTAL</th><th>STATUS / ACTION</th></tr></thead><tbody id="manageOrders"></tbody></table></div>
+      <p class="table-note">The chatbot saves confirmed orders and bookings (ORD-0001, RSV-0001, …), but the backend does not expose an order-list, status or kitchen-dispatch endpoint, so this table stays empty.</p>
+    </section>
+
+    <section class="manage-panel complaints-panel" id="complaints">
+      <div class="panel-title-row"><div><h2>Customer complaints</h2><p>Stored complaints per category, classified by the trained BGE + logistic-regression model.</p></div><span class="nlp-label complaint-label">✳ Complaint classifier</span></div>
+      <div id="complaintSummary"></div>
+      <p class="table-note">The backend stores each complaint with its predicted category and returns category counts (all eight categories, in fixed order). Individual complaint texts are not listed by the API.</p>
+    </section>
+
+    <section class="manage-panel reviews-panel" id="reviews">
+      <div class="panel-title-row"><div><h2>Customer reviews &amp; analysis</h2><p>Read each submitted review alongside its model sentiment and aspect analysis.</p></div><span class="nlp-label">✳ Sentiment &amp; aspect analysis</span></div>
+      <div class="table-tools review-tools"><div class="manage-tabs" role="tablist" aria-label="Filter reviews by sentiment"><button class="active" data-review-filter="all" role="tab">All</button><button data-review-filter="positive" role="tab">Positive</button><button data-review-filter="neutral" role="tab">Neutral</button><button data-review-filter="negative" role="tab">Negative</button></div><span class="filter-hint">Filters individual reviews and aggregate analysis</span></div>
+      <div class="review-records" id="reviewRecords"></div>
+      <h3 class="aggregate-section-title">Aggregate analysis</h3>
+      <div class="reviews-list" id="reviewsList"></div>
+      <p class="table-note">Reviews are analyzed with the sentiment and aspect models when submitted. The customer's star rating is collected on the customer page but is not stored by the review API.</p>
+    </section>
+
+    <footer class="manage-footer"><span>Urban Bites · Restaurant management</span><a href="index.html">Back to customer page ↑</a></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
