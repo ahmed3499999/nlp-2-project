@@ -52,8 +52,11 @@ def reviews_aggregate():
 
 @app.post("/complaints", response_model=ComplaintResponse)
 def complaints_create(payload: ComplaintRequest):
-    """Categorize a complaint (random placeholder classifier) and store it."""
-    return create_complaint(payload.text)
+    """Categorize a complaint from its text and store it."""
+    try:
+        return create_complaint(payload.text)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc))
 
 
 @app.get("/complaints/aggregate", response_model=ComplaintSummary)
@@ -66,7 +69,7 @@ def complaints_aggregate():
 def chatbot_message(payload: ChatRequest):
     """Send a message to the ordering / table-booking chatbot.
 
-    The response includes the updated `state`; pass it back with the next
+    The response includes the updated state; pass it back with the next
     message to continue the conversation, or omit it to start fresh.
     """
     return chatbot_reply(payload.message, payload.state)
