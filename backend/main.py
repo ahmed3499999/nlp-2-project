@@ -52,8 +52,11 @@ def reviews_aggregate():
 
 @app.post("/complaints", response_model=ComplaintResponse)
 def complaints_create(payload: ComplaintRequest):
-    """Categorize a complaint (random placeholder classifier) and store it."""
-    return create_complaint(payload.text)
+    """Classify a complaint with the trained model and store it."""
+    try:
+        return create_complaint(payload.text)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc))
 
 
 @app.get("/complaints/aggregate", response_model=ComplaintSummary)

@@ -1,17 +1,12 @@
-"""Customer complaints: categorize, store and summarize.
+"""Customer complaints: classify, store and summarize."""
 
-The classifier is a placeholder until the complaints notebook is available:
-``classify_complaint`` ignores the text and picks a random category from
-``CATEGORIES``. When the real model arrives, only that function changes.
-"""
-
-import random
 from collections import Counter
 from typing import Annotated, Literal
 
 from pydantic import BaseModel, Field, StringConstraints
 
 import db
+from complaint_classifier import classify_text
 
 MAX_TEXT_LENGTH = 5000
 
@@ -43,11 +38,6 @@ ComplaintText = Annotated[
 ]
 
 
-# ---------------------------------------------------------------------------
-# Schemas
-# ---------------------------------------------------------------------------
-
-
 class ComplaintRequest(BaseModel):
     text: ComplaintText = Field(
         description="Complaint text to categorize and store.",
@@ -59,7 +49,7 @@ class ComplaintResponse(BaseModel):
     id: int = Field(description="Stored complaint id.", examples=[1])
     text: str = Field(description="Original complaint text.")
     category: Category = Field(
-        description="Predicted complaint category (random placeholder for now).",
+        description="Category predicted from complaint text by the trained classifier.",
         examples=["late_delivery"],
     )
     created_at: str = Field(description="UTC timestamp when the complaint was stored.")
@@ -77,14 +67,9 @@ class ComplaintSummary(BaseModel):
     )
 
 
-# ---------------------------------------------------------------------------
-# Classification + storage
-# ---------------------------------------------------------------------------
-
-
 def classify_complaint(text: str) -> str:
-    """Placeholder classifier: random category until the real model is wired in."""
-    return random.choice(CATEGORIES)
+    """Classify complaint text using the trained embedding model."""
+    return classify_text(text)
 
 
 def create_complaint(text: str) -> dict:

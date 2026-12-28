@@ -5,9 +5,9 @@ When the dialog manager has no order/booking flow running, question-like
 messages are answered from the FAQ knowledge base in ``faq_data/``.
 
 The retriever is built when this module is imported, i.e. at backend startup
-(loading MiniLM takes ~25-40s on a cold start, so the server takes a bit longer
+(loading BGE-small takes ~25-40s on a cold start, so the server takes a bit longer
 to start but the first FAQ question is instant). Set ``FAQ_METHOD=tfidf`` to
-skip MiniLM and use the TF-IDF backup instead.
+skip BGE-small and use the TF-IDF backup instead.
 """
 
 import json
@@ -38,7 +38,7 @@ def is_question(text):
 # Foods customers may ask about that are not on the menu. Update this if the menu changes.
 NOT_ON_MENU = ("salad", "pasta", "soup", "sushi", "seafood", "fish", "shrimp", "steak", "taco",
                "noodle", "rice", "kebab", "pancake", "waffle", "coffee", "donut", "hot dog")
-DEFAULTS = {"minilm": {"low": 0.45, "high": 0.60}, "tfidf": {"low": 0.32, "high": 0.60}}
+DEFAULTS = {"bge": {"low": 0.82, "high": 0.87}, "tfidf": {"low": 0.32, "high": 0.60}}
 MARGIN = 0.03   # two answers this close are both shown
 
 
@@ -60,11 +60,11 @@ class Retriever:
         if os.environ.get("FAQ_METHOD") != "tfidf":
             try:
                 from sentence_transformers import SentenceTransformer
-                model = SentenceTransformer("all-MiniLM-L6-v2")
+                model = SentenceTransformer("BAAI/bge-small-en-v1.5")
             except Exception as error:  # not installed, or the model cannot be downloaded
-                print(f"MiniLM unavailable ({type(error).__name__}); using TF-IDF, which is much less accurate.")
+                print(f"BGE-small unavailable ({type(error).__name__}); using TF-IDF, which is much less accurate.")
         if model:
-            self.method = "minilm"
+            self.method = "bge"
             self.encode = lambda texts: model.encode([t.lower() for t in texts], normalize_embeddings=True)
         else:
             self.method = "tfidf"

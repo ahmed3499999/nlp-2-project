@@ -3,7 +3,7 @@
 Both environment variables must be set before the app modules are imported:
 ``db.py`` reads ``URBAN_BITES_DB`` at import time and ``faq.py`` reads
 ``FAQ_METHOD`` when the retriever is first built. TF-IDF keeps the suite fast;
-the MiniLM path is exercised by the live smoke run instead.
+the BGE-small path is exercised by the live smoke run instead.
 """
 
 import os

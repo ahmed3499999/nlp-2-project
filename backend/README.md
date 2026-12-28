@@ -4,8 +4,8 @@ FastAPI backend for Urban Bites. All routes live in `main.py`, each feature is i
 
 Features:
 - **Reviews** (`reviews.py`): each submitted review is analyzed by the sentiment model (`sentiment.py` + `tfidf_logistic_regression.joblib`, preprocessing from `../sentiment_classification.ipynb`) and the aspect-based model (`aspect_sentiment.py` + `best_real_validation.pt` + `bert/`, a BERT multi-head model ported from the team's `predict.py`), stored in SQLite, and summarized by an aggregate endpoint.
-- **Complaints** (`complaints.py`): submitted complaints are stored in SQLite with a category and summarized per category. The classifier is a **placeholder** that picks a random category until the complaints notebook is available.
-- **Order & table-booking chatbot** (`chatbot.py` + `chatbot_data/` + `chatbot_models/`), ported from `../Baseline_Chatbot (1).ipynb`. Confirmed orders/bookings are saved to a small SQLite database (`db.py`), and questions asked outside a flow are answered from the FAQ retriever (`faq.py` + `faq_data/`).
+- **Complaints** (`complaints.py` + `complaint_classifier.py`): raw complaint text is embedded with BGE and classified into one of eight categories by the trained logistic-regression model; results are stored in SQLite and summarized per category.
+- **Order & table-booking chatbot** (`chatbot.py` + `chatbot_data/` + `chatbot_models/`), ported from `../Baseline_Chatbot (1).ipynb`. Confirmed orders/bookings are saved to a small SQLite database (`db.py`), and questions asked outside a flow are answered from the FAQ retriever (`faq.py` + `faq_data/`, BGE-small embeddings from the Task 5 notebook `../Baseline_Chatbot_Task5.ipynb` + `../task5_bge.py`).
 
 ## Run
 
@@ -98,7 +98,9 @@ Aggregates the stored analyses over every review. With an empty database it retu
 
 ## Complaint endpoints
 
-> **Placeholder:** there is no trained complaint classifier yet. `classify_complaint(text)` ignores the text and returns a random category from the list below; everything else (storage, summary, schemas) is final, so only that function changes when the notebook arrives.
+The complaint route uses the trained category classifier from the Antigravity support-ticket work. It embeds raw complaint text with `BAAI/bge-small-en-v1.5` and the project query prefix, then predicts one of the eight categories with the saved logistic-regression model in `backend/models/complaint_category.joblib`. The encoder loads on the first complaint and is cached for later requests. The embedding model is downloaded from Hugging Face on first use unless it is already cached.
+
+The model was evaluated on synthetic tickets with an 80/20 stratified split (random state 42): **99.21% accuracy** and **99.20% macro-F1**. These results do not establish performance on real customer complaints; validate it on labeled restaurant data before relying on its predictions operationally. The API returns the predicted category, not a calibrated confidence score.
 
 Categories: `cancellation`, `cold_food`, `courier_problem`, `late_delivery`, `missing_item`, `payment_issue`, `refund_request`, `wrong_order`.
 
@@ -212,7 +214,7 @@ From the `backend/` folder:
 python -m pytest
 ```
 
-The first ABSA test loads the BERT model, so the suite takes longer on a cold start. Tests use a temporary SQLite database and force the FAQ retriever into its TF-IDF mode (`FAQ_METHOD=tfidf`) to stay fast; the MiniLM path is what runs normally.
+The first ABSA test loads the BERT model, so the suite takes longer on a cold start. Tests use a temporary SQLite database and force the FAQ retriever into its TF-IDF mode (`FAQ_METHOD=tfidf`) to stay fast; the BGE-small path is what runs normally.
 
 ## Layout
 
@@ -221,7 +223,9 @@ backend/
   main.py                 # FastAPI app + all routes
   preprocessing.py        # shared text preprocessing (sentiment, chatbot, ABSA, FAQ helpers)
   reviews.py              # review pipeline: submit (analyze + store) + aggregate
-  complaints.py           # complaints: submit (placeholder random category + store) + summary
+  complaints.py           # complaint schemas, storage, and summaries
+  complaint_classifier.py # lazy BGE encoder + trained category-model inference
+  models/complaint_category.joblib # trained eight-class classifier
   sentiment.py            # sentiment analyzer: result schema + TF-IDF/LR inference
   aspect_sentiment.py     # ABSA analyzer: result schemas + BERT inference
   chatbot.py              # chatbot feature: schemas, intent/NER models, Bot, entry point
@@ -240,6 +244,6 @@ backend/
 - Set `SENTIMENT_MODEL_PATH` to override the sentiment artifact location (`backend/tfidf_logistic_regression.joblib`).
 - Set `URBAN_BITES_DB` to use a different SQLite file path.
 - If `chatbot_models/` is deleted, `chatbot.py` retrains both models from `chatbot_data/` on the next start (~15s).
-- The FAQ retriever (MiniLM) loads **at startup** along with the chatbot models, so the server takes ~25–40s longer to start on a cold run, but the first FAQ question is instant. Set `FAQ_METHOD=tfidf` to use the TF-IDF backup instead of MiniLM (starts immediately).
+- The FAQ retriever (`BAAI/bge-small-en-v1.5`) loads **at startup** along with the chatbot models, so the server takes ~25–40s longer to start on a cold run (plus a one-time model download if it is not cached yet), but the first FAQ question is instant. Set `FAQ_METHOD=tfidf` to use the TF-IDF backup instead of BGE-small (starts immediately).
 
-> The sentiment artifact was pickled with scikit-learn 1.6.1; loading it under 1.8.0 works (verified by tests) but logs an `InconsistentVersionWarning`. Re-saving the artifact in the target environment removes the warning. The chatbot models were trained and saved locally with scikit-learn 1.8.0.
+> The sentiment artifact was pickled with scikit-learn 1.6.1 and the complaint classifier with 1.7.0; loading them under 1.8.0 works (verified) but logs an `InconsistentVersionWarning`. Re-saving the artifacts in the target environment removes the warning. The chatbot models were trained and saved locally with scikit-learn 1.8.0.
