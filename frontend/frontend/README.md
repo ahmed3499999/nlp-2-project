@@ -2,6 +2,8 @@
 
 English, responsive customer and restaurant-management pages for the Urban Bites FastAPI backend. No fabricated menu, order, customer, or review records are included — everything shown comes from the live backend.
 
+> Project-wide documentation: [root README](../../README.md) (overview + quick start), [docs/API.md](../../docs/API.md) (full API reference), [docs/ARCHITECTURE.md](../../docs/ARCHITECTURE.md) (architecture and NLP pipelines).
+
 ## Run
 
 1. Start the backend from `backend/` on port 8000 (see `backend/README.md`):

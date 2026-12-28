@@ -1,0 +1,23 @@
+{
+  "sklearn_version": "1.7.0",
+  "embed_model_id": "BAAI/bge-small-en-v1.5",
+  "features": "L2-normalized sentence embeddings of customer_message",
+  "targets": {
+    "category": {
+      "accuracy": 0.9921,
+      "macro_f1": 0.992,
+      "classes": [
+        "cancellation",
+        "cold_food",
+        "courier_problem",
+        "late_delivery",
+        "missing_item",
+        "payment_issue",
+        "refund_request",
+        "wrong_order"
+      ],
+      "majority_baseline_accuracy": 0.1293,
+      "beats_baseline": true
+    }
+  }
+}

@@ -2,6 +2,8 @@
 
 FastAPI backend for Urban Bites. All routes live in `main.py`, each feature is its own module next to it, and shared text preprocessing lives in `preprocessing.py`.
 
+> Project-wide documentation: [root README](../README.md) (overview + quick start), [docs/API.md](../docs/API.md) (full API reference), [docs/ARCHITECTURE.md](../docs/ARCHITECTURE.md) (NLP pipelines and design). This file is the backend feature reference with example payloads.
+
 Features:
 - **Reviews** (`reviews.py`): each submitted review is analyzed by the sentiment model (`sentiment.py` + `tfidf_logistic_regression.joblib`, preprocessing from `../sentiment_classification.ipynb`) and the aspect-based model (`aspect_sentiment.py` + `best_real_validation.pt` + `bert/`, a BERT multi-head model ported from the team's `predict.py`), stored in SQLite, and summarized by an aggregate endpoint.
 - **Complaints** (`complaints.py` + `complaint_classifier.py`): raw complaint text is embedded with BGE and classified into one of eight categories by the trained logistic-regression model; results are stored in SQLite and summarized per category.

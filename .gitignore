@@ -9,6 +9,10 @@ __pycache__/
 *.db-journal
 *.sqlite3
 
+# Large duplicate archives / earlier snapshots (not part of the final project tree)
+backend.zip
+new_faq/
+
 # Environments / editors
 .venv/
 venv/
