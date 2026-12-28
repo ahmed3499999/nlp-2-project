@@ -1,10 +1,12 @@
-"""Tests for submitting complaints and the complaint summary endpoint."""
+"""Tests for complaint classification, storage, and summaries."""
 
 import sqlite3
 
+import numpy as np
 import pytest
 from fastapi.testclient import TestClient
 
+import complaint_classifier
 import complaints
 import db
 from main import app
@@ -42,21 +44,51 @@ def summary():
     return response.json()
 
 
-def test_placeholder_classifier_only_returns_known_categories():
-    assert CATEGORIES == list(complaints.CATEGORIES)
-    seen = {complaints.classify_complaint("anything") for _ in range(200)}
-    assert seen <= set(CATEGORIES)
-    assert len(seen) > 1  # random, not a constant
+def test_classifier_encodes_raw_text_and_returns_model_prediction(monkeypatch):
+    seen = {}
+
+    class FakeEncoder:
+        def encode(self, texts, **kwargs):
+            seen["texts"] = texts
+            seen["kwargs"] = kwargs
+            return np.zeros((1, 384), dtype=np.float32)
+
+    class FakeClassifier:
+        classes_ = np.array(CATEGORIES)
+
+        def predict(self, vectors):
+            assert vectors.shape == (1, 384)
+            return np.array(["payment_issue"])
+
+    monkeypatch.setattr(
+        complaint_classifier, "_load_resources", lambda: (FakeEncoder(), FakeClassifier())
+    )
+    assert complaints.classify_complaint("  I was charged twice.  ") == "payment_issue"
+    assert seen["texts"] == [
+        "Represent this sentence for searching relevant passages: I was charged twice."
+    ]
+    assert seen["kwargs"]["normalize_embeddings"] is True
 
 
-def test_submit_complaint_stores_text_and_category():
+def test_classifier_rejects_blank_text_without_loading_model(monkeypatch):
+    monkeypatch.setattr(
+        complaint_classifier,
+        "_load_resources",
+        lambda: pytest.fail("blank input must be rejected before model loading"),
+    )
+    with pytest.raises(ValueError, match="must not be empty"):
+        complaints.classify_complaint("  ")
+
+
+def test_submit_complaint_stores_text_and_category(monkeypatch):
+    monkeypatch.setattr(complaints, "classify_complaint", lambda text: "late_delivery")
     text = "My order arrived 40 minutes late and the fries were cold."
     response = submit(text)
     assert response.status_code == 200
     body = response.json()
     assert body["id"] == 1
     assert body["text"] == text
-    assert body["category"] in CATEGORIES
+    assert body["category"] == "late_delivery"
     assert body["created_at"]
 
     stored = stored_complaints()
